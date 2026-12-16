@@ -2,7 +2,7 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#54258b"><meta name="description" content="حسابداری مومنین؛ مرکز تأمین و پخش ادویه">
+<meta name="theme-color" content="#54258b"><meta name="description" content="حسابداری مومنین؛ عطاری مومنین"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/icon-192.png" sizes="192x192"><link rel="apple-touch-icon" href="./icons/icon-192.png">
 
 <title>حسابداری مومنین</title>
 <style>
@@ -36,11 +36,36 @@ table{width:100%;border-collapse:collapse;background:white}th{background:#54258b
 #globalDataTools{background:#f7f2ff;border:1px solid #d9cde8;border-radius:10px;padding:10px;position:sticky;bottom:6px;z-index:4}#globalDataTools button{min-width:160px}@media print{#globalDataTools,.toolbar,.menu-panel,.status{display:none!important}}.ras-picker-wrap{position:relative;display:inline-flex;align-items:center;gap:6px;max-width:100%}.ras-picker-wrap>.ras-date{min-width:0;flex:1}.ras-calendar button{font-family:Tahoma}
 
 /* سربرگ اختصاصی فاکتور مومنین */
-.brand-print-head{display:flex;direction:ltr;align-items:center;gap:14px;padding:12px 15px;margin-bottom:14px;border-radius:12px;background:linear-gradient(110deg,#35106d,#54258b 55%,#7418a8);color:#fff;border-bottom:4px solid #d5b54a;print-color-adjust:exact;-webkit-print-color-adjust:exact}.brand-logo-wrap{width:112px;height:112px;flex:0 0 112px;display:flex;align-items:center;justify-content:center}.brand-logo-wrap img{width:100%;height:100%;object-fit:contain;border-radius:50%}.brand-morteza{display:block;font-family:Arial,"Segoe UI",sans-serif;font-size:9px;font-weight:800;letter-spacing:2px;line-height:1;color:#54258b;text-align:center}.brand-print-info{direction:rtl;text-align:right;flex:1;min-width:0}.brand-name{font-size:25px;font-weight:bold;color:#fff;letter-spacing:.5px}.brand-tagline{font-size:12px;color:#f1d56d;margin:2px 0 7px}.brand-doc-title{font-size:18px;font-weight:bold;color:#fff;margin-bottom:7px}.brand-meta{display:grid;grid-template-columns:1fr 1fr;gap:5px 12px;color:#fff;font-size:11px}.brand-meta b{color:#ffe28a}
+.brand-print-head{display:grid;direction:ltr;grid-template-columns:minmax(0,1fr) 132px minmax(0,1fr);grid-template-rows:auto auto auto;align-items:center;gap:4px 22px;padding:12px 15px;margin-bottom:14px;border-radius:12px;background:linear-gradient(110deg,#35106d,#54258b 55%,#7418a8);color:#fff;border-bottom:4px solid #d5b54a;print-color-adjust:exact;-webkit-print-color-adjust:exact;box-sizing:border-box}.brand-date{grid-column:1;grid-row:1;direction:rtl;text-align:right}.brand-doc-title{grid-column:1;grid-row:2;font-size:18px;font-weight:bold;color:#fff;text-align:right;margin:0}.brand-meta{grid-column:1;grid-row:3;display:flex;flex-direction:column;align-items:flex-start;gap:3px;color:#fff;font-size:13px;direction:rtl;text-align:right}.brand-logo-wrap{grid-column:2;grid-row:1 / span 3;width:132px;height:132px;flex:0 0 132px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}.brand-logo-wrap img{width:112px;height:112px;object-fit:contain;border-radius:50%;display:block}.brand-morteza{display:block;font-family:Arial,"Segoe UI",sans-serif;font-size:10px;font-weight:800;letter-spacing:2px;line-height:1;color:#f1d56d;text-align:center;text-transform:uppercase}.brand-print-info{grid-column:3;grid-row:1 / span 3;direction:rtl;text-align:right;min-width:0}.brand-name{font-size:27px;font-weight:bold;color:#fff;letter-spacing:.5px}.brand-tagline{font-size:14px;color:#f1d56d;margin:2px 0 7px}.brand-meta b{color:#ffe28a;font-size:1.08em;font-weight:900}
+
+/* قفل ورود آزمایشی؛ داده‌ها و بخش‌های برنامه را تغییر نمی‌دهد */
+#loginGate{position:fixed;inset:0;z-index:999999;background:linear-gradient(135deg,#eee8ff,#f8f5ff);display:flex;align-items:center;justify-content:center;padding:18px;font-family:Tahoma,Arial,sans-serif}
+#loginGate .login-card{width:min(420px,100%);background:#fff;border:1px solid #c9bddc;border-radius:18px;padding:26px;box-shadow:0 12px 40px #38205222;text-align:center}
+#loginGate .login-logo{width:62px;height:62px;margin:0 auto 12px;border-radius:50%;background:#54258b;color:#fff;display:grid;place-items:center;font-size:32px;font-weight:bold}
+#loginGate h2{color:#54258b;margin:8px 0 12px}
+#loginGate p{line-height:1.9;color:#514663;font-size:13px}
+#loginGate input{width:100%;padding:13px;border:1px solid #b9a8d1;border-radius:9px;font:16px Tahoma;text-align:center;margin:8px 0;box-sizing:border-box}
+#loginGate button{width:100%;padding:12px;border:0;border-radius:9px;background:#54258b;color:#fff;font:bold 15px Tahoma;cursor:pointer;margin-top:8px}
+#loginGate .login-error{color:#b42318;min-height:24px;font-size:13px}
 </style><script async src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 </head>
 <body>
-<header><div class="brand"><div class="logo">M</div><div><h1>مومنین</h1><small>تأمین و پخش ادویه‌جات</small></div><div class="header-actions"><button class="install-btn" type="button" onclick="renderBackupCenter()">پشتیبان‌گیری و انتقال</button></div></div></header>
+<div id="loginGate" role="dialog" aria-modal="true" aria-label="ورود به حسابداری مومنین">
+ <div class="login-card">
+  <div class="login-logo">M</div><h2>حسابداری مومنین</h2>
+  <p id="loginHint">برای ورود، رمز عبور خود را وارد کنید.</p>
+  <form id="loginForm" autocomplete="on">
+   <input id="loginPassword" type="password" autocomplete="current-password" placeholder="رمز عبور" required minlength="8">
+   <button type="button" class="secondary" style="background:#eee8ff;color:#54258b;margin-top:0" onclick="toggleLoginPassword()">نمایش / مخفی‌کردن رمز</button>
+   <input id="loginPasswordConfirm" type="password" autocomplete="new-password" placeholder="تکرار رمز عبور" required minlength="8" style="display:none">
+   <button id="loginSubmit" type="submit">ورود به برنامه</button>
+  </form>
+  <div id="loginError" class="login-error" aria-live="polite"></div>
+  <p style="font-size:11px;color:#786b88">این نسخه صرفاً نمونه آزمایشی قفل ورود روی همین دستگاه است؛ هنوز احراز هویت سروری و محافظت رمزنگاری‌شده از داده‌های محلی ندارد.</p>
+ </div>
+</div>
+
+<header><div class="brand"><div class="logo">M</div><div><h1>مومنین</h1><small>تأمین و پخش ادویه‌جات</small></div><div class="header-actions"><button id="pwaInstallButton" class="install-btn" type="button" hidden>نصب برنامه</button><button class="install-btn" type="button" onclick="renderBackupCenter()">پشتیبان‌گیری و انتقال</button></div></div></header>
 <main>
 <nav class="toolbar" id="toolbar">
 <div class="tile" data-menu="فروش"><span class="ico">🛒</span><b>فروش</b></div>
@@ -74,9 +99,9 @@ function parseNum(value){
  s=s.replace(/[٬،,\s]/g,'').replace(/٫/g,'.');
  const n=Number(s);return Number.isFinite(n)?n:0;
 }
-function fmtNum(value){return parseNum(value).toLocaleString('en-US',{minimumFractionDigits:0,maximumFractionDigits:3});}
-function fmtQty(value){return parseNum(value).toLocaleString('en-US',{minimumFractionDigits:0,maximumFractionDigits:3});}
-function fmtPrice(value){return Math.round(parseNum(value)).toLocaleString('en-US',{maximumFractionDigits:0});}
+function fmtNum(value){return parseNum(value).toLocaleString('fa-IR',{minimumFractionDigits:0,maximumFractionDigits:3});}
+function fmtQty(value){return parseNum(value).toLocaleString('fa-IR',{minimumFractionDigits:0,maximumFractionDigits:3});}
+function fmtPrice(value){return Math.round(parseNum(value)).toLocaleString('fa-IR',{maximumFractionDigits:0});}
 function numberInputBlur(el){if(!el||el.value.trim()==='')return;const isPrice=el.classList.contains('price')||['gPurchasePrice','gSalePrice'].includes(el.id);el.value=isPrice?fmtPrice(el.value):fmtNum(el.value);}
 function numberInputFocus(el){if(el)el.value=String(parseNum(el.value)||'');}
 function numericDocSort(a,b){const x=String(a.no??''),y=String(b.no??'');const nx=Number(x),ny=Number(y);return Number.isFinite(nx)&&Number.isFinite(ny)?nx-ny:x.localeCompare(y,'fa',{numeric:true});}
@@ -84,8 +109,8 @@ function focusNextField(event,ids){if(event.key!=='Enter')return;event.preventDe
 const menus={
 'فروش':['صدور فاکتور فروش','اصلاح و حذف','فهرست فاکتورها','صدور پیش‌فاکتور','اصلاح و حذف پیش‌فاکتور','فهرست پیش‌فاکتورها','برگشت از فروش','اصلاح و حذف برگشت از فروش','فهرست برگشت از فروش‌ها'],
 'خرید':['صدور فاکتور خرید','اصلاح و حذف فاکتور خرید','فهرست فاکتورهای خرید','برگشت از خرید','اصلاح و حذف برگشت از خرید','فهرست برگشت از خریدها'],
-'اشخاص':['معرفی شخص','فهرست اشخاص','جستجوی اشخاص'],
-'کالا و انبار':['معرفی کالا','فهرست کالاها','گردش کالا'],
+'اشخاص':['معرفی شخص','جستجوی اشخاص'],
+'کالا و انبار':['معرفی کالا','فهرست کالاها'],
 'دریافت':['ثبت دریافت','فهرست دریافت‌ها'],'پرداخت':['ثبت پرداخت','فهرست پرداخت‌ها'],
 'هزینه':['ثبت هزینه','فهرست هزینه‌ها'],'گزارشات و دفتر حساب':['گزارش اشخاص','گزارش کالاها','سود فاکتور خاص','گزارش بدهکاران و بستانکاران','راس‌گیری اسناد'],'مدیریت':['تنظیمات','پشتیبان‌گیری','گزارش سود و زیان ماهانه','مدیریت سال مالی']
 };
@@ -160,10 +185,10 @@ function showGoodMovement(code){
  movements.sort((a,b)=>String(a.date).localeCompare(String(b.date))||String(a.sort).localeCompare(String(b.sort))||String(a.docNo).localeCompare(String(b.docNo)));
  let balance=Number(g.openingStock)||0;
  let rows='';
- if(balance!==0)rows+=`<tr><td>مانده اول دوره</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>${balance.toLocaleString('en-US',{maximumFractionDigits:3})}</td></tr>`;
+ if(balance!==0)rows+=`<tr><td>مانده اول دوره</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>${balance.toLocaleString('fa-IR',{maximumFractionDigits:3})}</td></tr>`;
  movements.forEach(m=>{
   balance+=m.inQty-m.outQty;
-  rows+=`<tr><td>${invoiceEscape(m.date)}</td><td>${m.purchaseNo?`${invoiceEscape(m.purchaseNo)}${m.purchaseName?`<br><small>${invoiceEscape(m.purchaseName)}</small>`:''}`:'—'}</td><td>${m.salesNo?`${invoiceEscape(m.salesNo)}${m.salesName?`<br><small>${invoiceEscape(m.salesName)}</small>`:''}`:'—'}</td><td>${m.inQty?m.inQty.toLocaleString('en-US',{maximumFractionDigits:3}):'—'}</td><td>${m.inQty?Math.round(m.inPrice).toLocaleString('en-US',{maximumFractionDigits:3}):'—'}</td><td>${m.outQty?m.outQty.toLocaleString('en-US',{maximumFractionDigits:3}):'—'}</td><td>${m.outQty?Math.round(m.outPrice).toLocaleString('en-US',{maximumFractionDigits:3}):'—'}</td><td>${balance.toLocaleString('en-US',{maximumFractionDigits:3})}</td></tr>`;
+  rows+=`<tr><td>${invoiceEscape(m.date)}</td><td>${m.purchaseNo?`${invoiceEscape(m.purchaseNo)}${m.purchaseName?`<br><small>${invoiceEscape(m.purchaseName)}</small>`:''}`:'—'}</td><td>${m.salesNo?`${invoiceEscape(m.salesNo)}${m.salesName?`<br><small>${invoiceEscape(m.salesName)}</small>`:''}`:'—'}</td><td>${m.inQty?m.inQty.toLocaleString('fa-IR',{maximumFractionDigits:3}):'—'}</td><td>${m.inQty?Math.round(m.inPrice).toLocaleString('fa-IR',{maximumFractionDigits:3}):'—'}</td><td>${m.outQty?m.outQty.toLocaleString('fa-IR',{maximumFractionDigits:3}):'—'}</td><td>${m.outQty?Math.round(m.outPrice).toLocaleString('fa-IR',{maximumFractionDigits:3}):'—'}</td><td>${balance.toLocaleString('fa-IR',{maximumFractionDigits:3})}</td></tr>`;
  });
  document.getElementById('workspace').innerHTML=`<div class="page"><div class="page-head"><h2>گردش کالای ${invoiceEscape(g.name)}</h2><div><button class="secondary" onclick="renderGoodMovementPicker()">بازگشت به فهرست کالاها</button> <button class="secondary" onclick="renderGoodsList()">فهرست کالاها</button></div></div><div class="totalbar"><b>کد کالا: ${invoiceEscape(g.code)}</b><span>واحد: ${invoiceEscape(g.unit||'')}</span><span>مقدار هر واحد: ${fmtNum(g.unitAmount||g.amountPerUnit||0)}</span><b>مقدار موجود: ${fmtNum(getGoodBalance(g.code))}</b></div><div style="overflow:auto;margin-top:14px"><table><thead><tr><th rowspan="2">تاریخ</th><th rowspan="2">شماره فاکتور خرید</th><th rowspan="2">شماره فاکتور فروش</th><th colspan="2">وارده</th><th colspan="2">صادره</th><th rowspan="2">مقدار موجود</th></tr><tr><th>مقدار</th><th>فی خرید</th><th>مقدار</th><th>فی فروش</th></tr></thead><tbody>${rows||'<tr><td colspan="8" class="empty">برای این کالا گردش ثبت‌شده‌ای وجود ندارد.</td></tr>'}</tbody></table></div><p class="status">برگشت از فروش در ستون وارده و برگشت از خرید در ستون صادره محاسبه شده است.</p></div>`;
 }
@@ -293,70 +318,60 @@ function invoicePreviousBalance(x){
      .forEach(r=>balance+=(Number(r.debit)||0)-(Number(r.credit)||0));
  return balance;
 }
-function invoiceBrandHeader(type,x){
- const personLabel=type==='فاکتور خرید'?'فروشنده':'خریدار';
+function invoiceBrandHeader(type,x,personLabelOverride,numberLabelOverride){
+ const personLabel=personLabelOverride||(type==='فاکتور خرید'?'فروشنده':'خریدار');
+ const numberLabel=numberLabelOverride||'شماره فاکتور';
  const profile=appProfile();
- const shopName='مومنین';
+ const shopName='عطاری مومنین';
  const shopTagline='تأمین و پخش ادویه‌جات';
  const shopPhone=profile.phone||'';
  const shopAddress=profile.address||'';
  const previousBalance=invoicePreviousBalance(x);
  const previousText=previousBalance>0?'بدهکار':previousBalance<0?'بستانکار':'تسویه';
- return `<div class="brand-print-head"><div class="brand-date">تاریخ: <b>${invoiceEscape(x.date||'')}</b></div><div class="brand-print-info"><div class="brand-name">${invoiceEscape(shopName)}</div><div class="brand-tagline">${invoiceEscape(shopTagline)}</div>${shopPhone?`<div class="brand-shop-phone">تلفن: ${invoiceEscape(shopPhone)}</div>`:''}${shopAddress?`<div class="brand-shop-address">نشانی: ${invoiceEscape(shopAddress)}</div>`:''}</div><div class="brand-doc-title">${type}</div><div class="brand-logo-wrap"><img src="${MOMENIN_PRINT_LOGO}" alt="لوگوی Momenin"><span class="brand-morteza">MORTEZA</span></div><div class="brand-meta"><span>شماره فاکتور: <b>${invoiceEscape(x.no)}</b></span><span>${personLabel}: <b>${invoiceEscape(x.personName||x.personCode||'')}</b></span><span>مانده از قبل: <b>${fmtNum(Math.abs(previousBalance))} ${previousText}</b></span></div></div>`;
+ return `<div class="brand-print-head"><div class="brand-left"><div class="brand-date">تاریخ: <b>${invoiceEscape(x.date||'')}</b></div><div class="brand-doc-title">${type}</div><div class="brand-meta"><span>${numberLabel}: <b>${invoiceEscape(x.no)}</b></span><span>${personLabel}: <b>${invoiceEscape(x.personName||x.personCode||'')}</b></span><span>مانده از قبل: <b>${fmtNum(Math.abs(previousBalance))} ${previousText}</b></span></div></div><div class="brand-logo-wrap"><img src="${MOMENIN_PRINT_LOGO}" alt="لوگوی Momenin"><span class="brand-morteza">MORTEZA</span></div><div class="brand-print-info"><div class="brand-name">${invoiceEscape(shopName)}</div><div class="brand-tagline">${invoiceEscape(shopTagline)}</div>${shopPhone?`<div class="brand-shop-phone">تلفن: ${invoiceEscape(shopPhone)}</div>`:''}${shopAddress?`<div class="brand-shop-address">نشانی: ${invoiceEscape(shopAddress)}</div>`:''}</div></div>`;
 }
 function openInvoicePrint(areaId,size,title){
  const area=document.getElementById(areaId);if(!area)return;
  const w=window.open('','_blank','width=900,height=700');
  if(!w){alert('لطفاً اجازه بازشدن پنجره چاپ را بدهید.');return;}
- // چاپ دقیق همان پیش‌نمایش فاکتور داخل برنامه؛ بدون ساخت جلد یا صفحه‌بندی مصنوعی
  const clone=area.cloneNode(true);
  clone.querySelectorAll('button,.no-print').forEach(el=>el.remove());
  const pageSize=size==='A4'?'A4 portrait':size==='A5'?'A5 portrait':'80mm auto';
- const styles=Array.from(document.querySelectorAll('style')).map(el=>el.textContent).join('\n');
- const extraCss=`
- @page{size:${pageSize};margin:${size==='ROLL'?'4mm':size==='A5'?'6mm':'9mm'}}
+ const styles=`
+ @page{size:${pageSize};margin:${size==='ROLL'?'4mm':size==='A5'?'5mm':'9mm'}}
+ *{box-sizing:border-box;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
  html,body{margin:0!important;padding:0!important;background:#fff!important}
  body{font-family:Tahoma,Arial,sans-serif;direction:rtl;color:#282039}
- .print-invoice{width:100%!important;max-width:none!important;margin:0!important;padding:${size==='ROLL'?'2mm':size==='A5'?'2mm':'3mm'}!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:#fff!important}
- .brand-print-head{break-inside:avoid;page-break-inside:avoid}
- .brand-print-head{width:100%!important;margin-left:auto!important;margin-right:auto!important;position:relative!important;display:grid!important;direction:rtl;grid-template-columns:minmax(0,1fr) 2.5cm minmax(0,1fr);grid-template-rows:auto auto auto;align-items:center;gap:4px 10px;min-height:calc(2.5cm + 18px)!important;padding:7px 12px!important;margin-bottom:9px!important;overflow:hidden;background:#fff!important;color:#54258b!important;border:1.5px solid #54258b!important;border-bottom:3px solid #54258b!important;border-radius:8px!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;box-sizing:border-box!important}
- .brand-date{grid-column:1;grid-row:1;position:static!important;width:auto!important;direction:rtl;text-align:right!important;font-size:12px!important;font-weight:700;color:#54258b!important;white-space:normal!important;line-height:1.5}
- .brand-date b{font-size:12px!important;color:#54258b!important}
- .brand-print-info{grid-column:3;grid-row:1 / span 3;position:static!important;direction:rtl;text-align:right!important;width:auto!important;min-width:0!important;margin:0!important;padding:0 4px!important;color:#54258b!important;align-self:center!important}
- .brand-name{font-size:19px!important;text-align:right;line-height:1.5;color:#54258b!important;overflow-wrap:anywhere}
- .brand-tagline{text-align:right;line-height:1.5;margin:1px 0 2px!important;color:#54258b!important;overflow-wrap:anywhere}
- .brand-shop-phone,.brand-shop-address{font-size:10px!important;line-height:1.6;color:#54258b!important;text-align:right;overflow-wrap:anywhere}
- .brand-doc-title{grid-column:1;grid-row:2;position:static!important;transform:none!important;width:auto!important;text-align:right!important;font-size:17px!important;line-height:1.5;margin:0!important;color:#54258b!important}
- .brand-logo-wrap{grid-column:2;grid-row:1 / span 3;position:static!important;transform:none!important;width:2.5cm!important;max-width:2.5cm!important;min-width:2.5cm!important;height:2.5cm!important;max-height:2.5cm!important;flex:0 0 2.5cm!important;margin:0 auto!important;padding:0!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:1px!important}
- .brand-logo-wrap img{display:block;width:2.15cm!important;max-width:2.15cm!important;height:2.15cm!important;max-height:2.15cm!important;object-fit:contain;flex:0 0 2.15cm!important}.brand-morteza{display:block;font-family:Arial,"Segoe UI",sans-serif!important;font-size:8px!important;font-weight:800!important;letter-spacing:2px!important;line-height:1!important;color:#54258b!important;text-align:center!important;text-transform:uppercase!important}
- .brand-meta{grid-column:1;grid-row:3;position:static!important;width:auto!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;font-size:11px!important;text-align:right!important;gap:2px!important;color:#54258b!important;border:0!important;padding:0!important;min-width:0!important}
- .brand-meta span,.brand-meta b{font-size:11px!important;font-weight:700!important;color:#54258b!important;overflow-wrap:anywhere;line-height:1.45}
- .print-invoice,.print-invoice *{color:#54258b!important}
- .print-table th{background:#fff!important;color:#54258b!important;border:1px solid #54258b!important}
- .print-table td{color:#54258b!important;border:1px solid #b9a7d1!important}
- .print-totals>div{background:#fff!important;color:#54258b!important;border:1px solid #d9cde8!important;padding:5px 8px!important}
- .print-totals .grand{color:#54258b!important;background:#fff!important;border:1.5px solid #54258b!important}
-
-
- .print-table{width:calc(100% - 2mm);margin-left:auto;margin-right:auto;border-collapse:collapse;page-break-inside:auto}
- .print-table{table-layout:auto}
- .print-table th,.print-table td{font-size:${size==='ROLL'?'11px':size==='A5'?'13px':'15px'}!important;padding:${size==='ROLL'?'calc(5px - 1mm) 3px':size==='A5'?'calc(8px - 1mm) 5px':'calc(10px - 1mm) 7px'}!important;line-height:1.65!important}
- .print-table th{font-weight:700}
- .print-table td{font-weight:500}
- .print-table thead{display:table-header-group}.print-table tbody{display:table-row-group}
- .brand-shop-phone,.brand-shop-address{overflow-wrap:anywhere}
- .print-totals{font-size:16px!important;line-height:1.8!important}.print-totals>div{font-size:16px!important}.print-totals>div b{font-size:16px!important}.print-totals .grand{font-size:13px!important}
- .print-totals .grand b{font-size:13px!important}
- .print-table tr{break-inside:avoid;page-break-inside:avoid}
- .print-totals,.print-extra,.signatures{break-inside:avoid;page-break-inside:avoid}
- .signatures{margin-top:${size==='A5'?'10mm':'15mm'}!important}
- *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;box-sizing:border-box}
- ${size==='A5'?'.brand-print-head{grid-template-columns:minmax(0,1fr) 2cm minmax(0,1fr)!important;min-height:calc(2cm + 12px)!important}.brand-logo-wrap{width:2cm!important;max-width:2cm!important;height:2cm!important;max-height:2cm!important;min-width:2cm!important;min-height:2cm!important}.brand-logo-wrap img{width:2cm!important;height:2cm!important;max-width:2cm!important;max-height:2cm!important}.brand-name{font-size:18px!important}.brand-tagline{font-size:10px!important}.brand-doc-title{font-size:18px!important}.brand-date,.brand-date b{font-size:12px!important}.brand-shop-phone,.brand-shop-address{font-size:9px!important}.brand-meta,.brand-meta span,.brand-meta b{font-size:12px!important}.print-table th,.print-table td{font-size:12px!important;padding:calc(7px - 1mm) 4px!important}.print-totals,.print-extra{font-size:13px!important}.print-totals>div,.print-totals>div b{font-size:13px!important}.print-totals .grand,.print-totals .grand b{font-size:13px!important}':''}
- ${size==='ROLL'?'.brand-print-head{grid-template-columns:minmax(0,1fr) 1.7cm minmax(0,1fr)!important;min-height:calc(1.7cm + 12px)!important}.brand-logo-wrap{width:1.7cm!important;max-width:1.7cm!important;height:1.7cm!important;max-height:1.7cm!important;min-width:1.7cm!important;min-height:1.7cm!important}.brand-logo-wrap img{width:1.7cm!important;height:1.7cm!important;max-width:1.7cm!important;max-height:1.7cm!important}.brand-name{font-size:15px!important}.brand-tagline{font-size:8px!important}.brand-doc-title{font-size:15px!important}.brand-date,.brand-date b{font-size:10px!important}.brand-shop-phone,.brand-shop-address{font-size:8px!important}.brand-meta,.brand-meta span,.brand-meta b{font-size:10px!important}.print-table th,.print-table td{font-size:10px!important;padding:calc(4px - 1mm) 2px!important}.print-totals,.print-extra{font-size:11px!important}.print-totals>div,.print-totals>div b{font-size:11px!important}.print-totals .grand,.print-totals .grand b{font-size:13px!important}.signatures{margin-top:7mm!important}':''}
- @media print{body{overflow:visible!important}.print-invoice{break-inside:auto}.print-table{break-inside:auto;page-break-inside:auto}.print-table tr{break-inside:avoid;page-break-inside:avoid}}
+ .print-invoice{display:block!important;width:100%!important;max-width:none!important;margin:0!important;padding:${size==='ROLL'?'1mm':size==='A5'?'1mm':'3mm'}!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:#fff!important;color:#282039!important}
+ .brand-print-head{display:flex!important;flex-direction:row!important;direction:rtl!important;align-items:center!important;justify-content:space-between!important;gap:2mm!important;width:100%!important;min-height:${size==='A5'?'30mm':size==='ROLL'?'25mm':'35mm'}!important;height:auto!important;margin:0 0 ${size==='A5'?'2mm':'4mm'}!important;padding:${size==='A5'?'2mm':'3mm'}!important;overflow:visible!important;border:1px solid #54258b!important;border-bottom:2px solid #54258b!important;border-radius:2mm!important;background:#fff!important;color:#54258b!important;break-inside:avoid!important;page-break-inside:avoid!important;break-after:avoid-page!important;page-break-after:avoid!important}
+ .brand-left{display:flex!important;flex:1 1 0!important;min-width:0!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;gap:1mm!important;text-align:right!important}
+ .brand-date{font-size:${size==='A5'?'10px':'12px'}!important;line-height:1.35!important;color:#54258b!important;white-space:normal!important}
+ .brand-doc-title{display:block!important;position:static!important;transform:none!important;width:auto!important;margin:0!important;font-size:${size==='A5'?'15px':'18px'}!important;font-weight:bold!important;line-height:1.4!important;text-align:right!important;color:#54258b!important}
+ .brand-meta{display:flex!important;position:static!important;flex-direction:column!important;align-items:flex-start!important;gap:.5mm!important;width:auto!important;min-width:0!important;padding:0!important;margin:0!important;border:0!important;font-size:${size==='A5'?'10px':'12px'}!important;line-height:1.4!important;color:#54258b!important;text-align:right!important}
+ .brand-meta span,.brand-meta b{font-size:inherit!important;line-height:inherit!important;color:#54258b!important;overflow-wrap:anywhere!important}.brand-meta b{font-weight:900!important;font-size:1.08em!important}
+ .brand-logo-wrap{display:flex!important;position:static!important;transform:none!important;flex:0 0 ${size==='A5'?'22mm':size==='ROLL'?'18mm':'27mm'}!important;width:${size==='A5'?'22mm':size==='ROLL'?'18mm':'27mm'}!important;min-width:${size==='A5'?'22mm':size==='ROLL'?'18mm':'27mm'}!important;max-width:${size==='A5'?'22mm':size==='ROLL'?'18mm':'27mm'}!important;height:auto!important;max-height:none!important;min-height:0!important;margin:0!important;padding:0!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:.5mm!important;overflow:visible!important}
+ .brand-logo-wrap img{display:block!important;width:${size==='A5'?'20mm':size==='ROLL'?'16mm':'25mm'}!important;height:${size==='A5'?'20mm':size==='ROLL'?'16mm':'25mm'}!important;max-width:none!important;max-height:none!important;object-fit:contain!important;border-radius:50%!important;flex:0 0 auto!important}
+ .brand-morteza{display:block!important;font-family:Arial,sans-serif!important;font-size:${size==='A5'?'7px':'8px'}!important;font-weight:800!important;letter-spacing:1.5px!important;line-height:1!important;color:#54258b!important;text-align:center!important}
+ .brand-print-info{display:block!important;position:static!important;flex:1 1 0!important;min-width:0!important;width:auto!important;margin:0 10mm 0 0!important;padding:0!important;direction:rtl!important;text-align:right!important;color:#54258b!important}
+ .brand-name{font-size:${size==='A5'?'17px':'22px'}!important;font-weight:bold!important;line-height:1.4!important;color:#54258b!important;overflow-wrap:anywhere!important}
+ .brand-tagline{font-size:${size==='A5'?'9px':'12px'}!important;line-height:1.4!important;margin:0 0 1mm!important;color:#54258b!important}
+ .brand-shop-phone,.brand-shop-address{font-size:${size==='A5'?'9px':'11px'}!important;line-height:1.45!important;color:#54258b!important;overflow-wrap:anywhere!important}.brand-shop-phone{font-weight:800!important}
+ .print-table{display:table!important;width:calc(100% - 3mm)!important;margin:0 auto!important;border-collapse:collapse!important;table-layout:auto!important;break-before:avoid-page!important;page-break-before:avoid!important;break-inside:auto!important;page-break-inside:auto!important}
+ .print-table thead{display:table-header-group!important}.print-table tbody{display:table-row-group!important}
+ .print-table th,.print-table td{border:1px solid #9c8bb4!important;text-align:center!important;vertical-align:middle!important;font-size:${size==='A5'?'10px':size==='ROLL'?'9px':'13px'}!important;padding:${size==='A5'?'2px 3px': '5px'}!important;line-height:1.25!important;color:#282039!important}
+ .print-table th{background:#eee8ff!important;color:#54258b!important;font-weight:bold!important}
+ .print-table tbody tr{height:${size==='A5'?'7mm':size==='A4'?'7mm':'auto'}!important;break-inside:avoid!important;page-break-inside:avoid!important}
+ .print-table td:nth-child(2),.print-table td:not(:nth-child(2)){font-weight:700!important}
+ .print-totals{display:grid!important;grid-template-columns:1fr 1fr!important;gap:1mm 3mm!important;margin:3mm 0!important;padding:0!important;background:#fff!important;break-inside:avoid!important;page-break-inside:avoid!important;font-size:${size==='A5'?'10px':'13px'}!important;line-height:1.5!important}
+ .print-totals>div{padding:1mm!important;background:#fff!important;color:#282039!important;border:0!important;font-size:inherit!important}
+ .print-totals .grand,.print-totals .grand b{font-size:${size==='A5'?'11px':'15px'}!important;font-weight:bold!important;color:#54258b!important}
+ .print-extra{margin-top:2mm!important;font-size:${size==='A5'?'9px':'12px'}!important;line-height:1.5!important;break-inside:avoid!important;page-break-inside:avoid!important}
+ .signatures{display:flex!important;justify-content:space-between!important;margin-top:${size==='A5'?'7mm':'12mm'}!important;break-inside:avoid!important;page-break-inside:avoid!important}
+ .signatures span{width:35%!important;border-top:1px solid #777!important;text-align:center!important;padding-top:2mm!important;font-size:10px!important}
+ @media print{html,body{overflow:visible!important}.brand-print-head{break-inside:avoid!important;page-break-inside:avoid!important}.print-table{break-before:avoid-page!important;page-break-before:avoid!important}}
  `;
  w.document.open();
- w.document.write(`<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><style>${styles}\n${extraCss}</style></head><body>${clone.outerHTML}<script>window.onload=()=>setTimeout(()=>window.print(),350)<\/script></body></html>`);
+ w.document.write(`<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><style>${styles}</style></head><body>${clone.outerHTML}<script>window.onload=()=>setTimeout(()=>window.print(),500)<\/script></body></html>`);
  w.document.close();
 }
 
@@ -365,7 +380,7 @@ function viewInvoice(no){
  const x=all.find(v=>String(v.no)===String(no));
  if(!x){alert('فاکتور پیدا نشد.');return;}
  const rows=(x.rows||[]).map((r,i)=>`<tr><td>${i+1}</td><td>${invoiceEscape(r.name)}</td><td>${fmtNum(r.qty)}</td><td>${fmtPrice(r.price)}</td><td>${fmtNum(r.amount)}</td></tr>`).join('');
- const content=`<div class="print-invoice" id="printInvoice">${invoiceBrandHeader('فاکتور فروش',x)}<table class="print-table"><thead><tr><th>ردیف</th><th>شرح کالا</th><th>مقدار</th><th>قیمت واحد</th><th>مبلغ</th></tr></thead><tbody>${rows||'<tr><td colspan="5">ردیفی ثبت نشده است</td></tr>'}</tbody></table><div class="print-totals"><div>مخارج: <b>${fmtNum(x.expenses)}</b></div><div>جمع کالاها: <b>${(x.rows||[]).reduce((a,r)=>a+(Number(r.amount)||0),0).toLocaleString('en-US',{maximumFractionDigits:3})}</b></div><div>تخفیف (${fmtNum(x.discountPercent)}٪): <b>${fmtNum(x.discountAmount)}</b></div><div class="grand">جمع نهایی: <b>${fmtNum(x.total)}</b></div></div><div class="print-extra"><div>توضیحات: ${invoiceEscape(x.note||'')}</div></div><div class="signatures"><span>امضای فروشنده</span><span>امضای خریدار</span></div></div>`;
+ const content=`<div class="print-invoice" id="printInvoice">${invoiceBrandHeader('فاکتور فروش',x)}<table class="print-table"><thead><tr><th>ردیف</th><th>شرح کالا</th><th>مقدار</th><th>قیمت واحد</th><th>مبلغ</th></tr></thead><tbody>${rows||'<tr><td colspan="5">ردیفی ثبت نشده است</td></tr>'}</tbody></table><div class="print-totals"><div>مخارج: <b>${fmtNum(x.expenses)}</b></div><div>جمع کالاها: <b>${(x.rows||[]).reduce((a,r)=>a+(Number(r.amount)||0),0).toLocaleString('fa-IR',{maximumFractionDigits:3})}</b></div><div>تخفیف (${fmtNum(x.discountPercent)}٪): <b>${fmtNum(x.discountAmount)}</b></div><div class="grand">جمع نهایی: <b>${fmtNum(x.total)}</b></div></div><div class="print-extra"><div>توضیحات: ${invoiceEscape(x.note||'')}</div></div><div class="signatures"><span>امضای فروشنده</span><span>امضای خریدار</span></div></div>`;
  document.getElementById('workspace').innerHTML=`<div class="page"><div class="page-head"><h2>مشاهده فاکتور شماره ${invoiceEscape(x.no)}</h2><div><button class="primary" onclick="printInvoiceView('A4')" title="چاپ فاکتور"><span aria-hidden="true">🖨️</span> چاپ</button> <button class="secondary" onclick="saveInvoicePdf('A4')" title="ذخیره فاکتور به صورت PDF"><span aria-hidden="true">⬇️</span> ذخیره PDF</button> <button class="secondary" onclick="printInvoiceView('A5')">چاپ A5</button> <button class="secondary" onclick="printInvoiceView('ROLL')">چاپ رول</button> <button class="secondary" onclick="editInvoice('${String(x.no).replace(/'/g,"\\'")}')">اصلاح فاکتور</button> <button class="secondary" onclick="renderInvoiceList()">بازگشت به فهرست</button></div></div>${content}</div>`;
 }
 function printInvoiceView(size='A4'){openInvoicePrint('printInvoice',size,'چاپ فاکتور فروش');}
@@ -374,7 +389,7 @@ function saveInvoicePdf(size='A4'){openInvoicePrint('printInvoice',size,'ذخی�
 function editInvoice(no){let all=JSON.parse(localStorage.getItem('momenin_sales_invoices')||'[]');let x=all.find(v=>String(v.no)===String(no));if(!x){alert('فاکتور پیدا نشد.');return;}renderInvoice('فروش',x);}
 function deleteInvoice(no){if(!confirm('آیا از حذف فاکتور شماره '+no+' مطمئن هستید؟'))return;let all=JSON.parse(localStorage.getItem('momenin_sales_invoices')||'[]');let found=all.some(x=>String(x.no)===String(no));all=all.filter(x=>String(x.no)!==String(no));localStorage.setItem('momenin_sales_invoices',JSON.stringify(all));let ledger=JSON.parse(localStorage.getItem('momenin_visitor_commissions')||'[]').filter(x=>String(x.invoiceNo)!==String(no));localStorage.setItem('momenin_visitor_commissions',JSON.stringify(ledger));renderInvoiceList();if(found)alert('فاکتور و پورسانت مرتبط با آن حذف شد.');}
 function nextInvoiceNo(){const all=JSON.parse(localStorage.getItem('momenin_sales_invoices')||'[]');const used=new Set(all.map(x=>String(x.no)));let n=1001;while(used.has(String(n)))n++;return n;}
-function rowHtml(n){return `<tr><td style="text-align:center">${n}</td><td><div class="input-pick"><input class="gcode" placeholder="کد" autocomplete="off" onclick="openLookup('good','',this)" oninput="openLookup('good',this.value,this)" onkeydown="lookupKey(event,'good')"><button onclick="openLookup('good','',this.previousElementSibling)">...</button></div></td><td><input class="gname" placeholder="نام کالا" readonly></td><td><input class="qty" type="text" inputmode="decimal" autocomplete="off" placeholder="مقدار" oninput="calcRow(this)" onfocus="numberInputFocus(this)" onblur="numberInputBlur(this)" onkeydown="if(event.key==='Enter'){event.preventDefault();handleQtyEnter(this)}"></td><td><input class="price" type="text" inputmode="numeric" autocomplete="off" placeholder="قیمت واحد" oninput="calcRow(this)" onfocus="numberInputFocus(this)" onkeydown="if(event.key==='Enter'){event.preventDefault();advanceAfterPrice(this)}" onblur="numberInputBlur(this);autoCreateNextRow(this)"></td><td><input class="amount" readonly value="0"></td><td style="text-align:center"><button class="secondary" onclick="removeRow(this)">×</button></td></tr>`}
+function rowHtml(n){return `<tr><td style="text-align:center">${n}</td><td><div class="input-pick"><input class="gcode" placeholder="کد" autocomplete="off" onclick="openLookup('good','',this)" oninput="openLookup('good',this.value,this)" onkeydown="lookupKey(event,'good')"><button onclick="openLookup('good','',this.previousElementSibling)">...</button></div></td><td><input class="gname" placeholder="شرح کالا را وارد کنید"></td><td><input class="qty" type="text" inputmode="decimal" autocomplete="off" placeholder="مقدار" oninput="calcRow(this)" onfocus="numberInputFocus(this)" onblur="numberInputBlur(this)" onkeydown="if(event.key==='Enter'){event.preventDefault();handleQtyEnter(this)}"></td><td><input class="price" type="text" inputmode="numeric" autocomplete="off" placeholder="قیمت واحد" oninput="calcRow(this)" onfocus="numberInputFocus(this)" onkeydown="if(event.key==='Enter'){event.preventDefault();advanceAfterPrice(this)}" onblur="numberInputBlur(this);autoCreateNextRow(this)"></td><td><input class="amount" readonly value="0"></td><td style="text-align:center"><button class="secondary" onclick="removeRow(this)">×</button></td></tr>`}
 function validInvoiceQty(input){const raw=String(input?.value??'').trim();return raw!=='' && Number.isFinite(parseNum(raw)) && parseNum(raw)>0;}
 function handleQtyEnter(input){const tr=input.closest('tr');if(!tr.querySelector('.gcode').value.trim()){alert('ابتدا کالا را انتخاب کنید.');tr.querySelector('.gcode').focus();return;}if(!validInvoiceQty(input)){alert('لطفاً مقدار کالا را به‌صورت عددی و بیشتر از صفر وارد کنید.');input.focus();input.select();return;}tr.querySelector('.price').focus();}
 function validateInvoiceQuantities(){const rows=[...document.querySelectorAll('#invoiceRows tr')];for(const tr of rows){const code=tr.querySelector('.gcode')?.value.trim();if(!code)continue;const qty=tr.querySelector('.qty');if(!validInvoiceQty(qty)){alert('مقدار کالای «'+(tr.querySelector('.gname')?.value||code)+'» خالی، نامعتبر یا صفر است. لطفاً مقدار صحیح و بیشتر از صفر وارد کنید.');qty.focus();qty.select();return false;}}return true;}
@@ -398,7 +413,15 @@ function openLookup(type,q='',input=null){
 }
 function drawResults(items,q,type){
  const query=String(q||'').trim().toLocaleLowerCase();
- lookupFiltered=items.filter(x=>((String(x.name||'')+' '+String(x.family||'')).toLocaleLowerCase().includes(query))||String(x.code).toLocaleLowerCase().startsWith(query)).sort((a,b)=>((a.family||'')+' '+a.name).localeCompare((b.family||'')+' '+b.name,'fa'));
+ const latinDigits=v=>String(v??'').replace(/[۰-۹]/g,d=>String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d))).replace(/[٠-٩]/g,d=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)));
+ const numericQuery=/^[0-9۰-۹٠-٩]+$/.test(query);
+ lookupFiltered=items.filter(x=>{
+  const code=latinDigits(x.code).trim();
+  if(numericQuery)return code===latinDigits(query);
+  if(!query)return true;
+  if(type==='person'||type==='visitor')return String(x.family||'').trim().toLocaleLowerCase().startsWith(query);
+  return String(x.name||'').trim().toLocaleLowerCase().startsWith(query);
+ }).sort((a,b)=>((a.family||'')+' '+a.name).localeCompare((b.family||'')+' '+b.name,'fa'));
  lookupActiveIndex=0;
  renderLookupResults(type);
 }
@@ -598,9 +621,10 @@ function viewPreInvoice(no){
  const x=JSON.parse(localStorage.getItem('momenin_pre_invoices')||'[]').find(v=>String(v.no)===String(no));
  if(!x){alert('پیش‌فاکتور پیدا نشد.');return;}
  const rows=(x.rows||[]).map((r,i)=>`<tr><td>${i+1}</td><td>${invoiceEscape(r.name)}</td><td>${fmtNum(r.qty)}</td><td>${fmtPrice(r.price)}</td><td>${fmtNum(r.amount)}</td></tr>`).join('');
- const content=`<div class="print-invoice" id="printInvoice"><div class="print-head"><h1>مومنین</h1><div>تأمین و پخش ادویه‌جات</div><h2>پیش‌فاکتور فروش</h2></div><div class="print-meta"><div><b>شماره:</b> ${invoiceEscape(x.no)}</div><div><b>تاریخ:</b> ${invoiceEscape(x.date||'')}</div><div><b>خریدار:</b> ${invoiceEscape(x.personName||'')}</div><div><b>کد شخص:</b> ${invoiceEscape(x.personCode||'')}</div></div><table class="print-table"><thead><tr><th>ردیف</th><th>شرح کالا</th><th>مقدار</th><th>قیمت واحد</th><th>مبلغ</th></tr></thead><tbody>${rows}</tbody></table><div class="print-totals"><div>مخارج: <b>${fmtNum(x.expenses)}</b></div><div class="grand">جمع: <b>${fmtNum(x.total)}</b></div></div><div class="print-extra"><div>ویزیتور: ${invoiceEscape(x.visitor||'')}</div><div>پورسانت: ${fmtNum(x.commissionAmount)}</div><div>توضیحات: ${invoiceEscape(x.note||'')}</div></div><div class="signatures"><span>امضای فروشنده</span><span>امضای خریدار</span></div></div>`;
- document.getElementById('workspace').innerHTML=`<div class="page"><div class="page-head"><h2>مشاهده پیش‌فاکتور شماره ${invoiceEscape(x.no)}</h2><div><button class="primary" onclick="printInvoiceView('A4')" title="چاپ پیش‌فاکتور"><span aria-hidden="true">🖨️</span> چاپ</button> <button class="secondary" onclick="savePreInvoicePdf('A4')" title="ذخیره پیش‌فاکتور به صورت PDF"><span aria-hidden="true">⬇️</span> ذخیره PDF</button> <button class="secondary" onclick="editPreInvoice('${invoiceEscape(x.no)}')">اصلاح</button> <button class="secondary" onclick="convertPreInvoice('${invoiceEscape(x.no)}')">تبدیل به فاکتور فروش</button> <button class="secondary" onclick="renderPreInvoiceList()">بازگشت</button></div></div>${content}</div>`;
+ const content=`<div class="print-invoice" id="printInvoice">${invoiceBrandHeader('پیش‌فاکتور فروش',x)}<table class="print-table"><thead><tr><th>ردیف</th><th>شرح کالا</th><th>مقدار</th><th>قیمت واحد</th><th>مبلغ</th></tr></thead><tbody>${rows}</tbody></table><div class="print-totals"><div>مخارج: <b>${fmtNum(x.expenses)}</b></div><div class="grand">جمع: <b>${fmtNum(x.total)}</b></div></div><div class="print-extra"><div>ویزیتور: ${invoiceEscape(x.visitor||'')}</div><div>پورسانت: ${fmtNum(x.commissionAmount)}</div><div>توضیحات: ${invoiceEscape(x.note||'')}</div></div><div class="signatures"><span>امضای فروشنده</span><span>امضای خریدار</span></div></div>`;
+ document.getElementById('workspace').innerHTML=`<div class="page"><div class="page-head"><h2>مشاهده پیش‌فاکتور شماره ${invoiceEscape(x.no)}</h2><div><button class="primary" onclick="printPreInvoiceView('A4')" title="چاپ پیش‌فاکتور"><span aria-hidden="true">🖨️</span> چاپ A4</button> <button class="secondary" onclick="savePreInvoicePdf('A4')" title="ذخیره پیش‌فاکتور به صورت PDF"><span aria-hidden="true">⬇️</span> ذخیره PDF</button> <button class="secondary" onclick="printPreInvoiceView('A5')">چاپ A5</button> <button class="secondary" onclick="printPreInvoiceView('ROLL')">چاپ رول</button> <button class="secondary" onclick="editPreInvoice('${invoiceEscape(x.no)}')">اصلاح</button> <button class="secondary" onclick="convertPreInvoice('${invoiceEscape(x.no)}')">تبدیل به فاکتور فروش</button> <button class="secondary" onclick="renderPreInvoiceList()">بازگشت</button></div></div>${content}</div>`;
 }
+function printPreInvoiceView(size='A4'){openInvoicePrint('printInvoice',size,'چاپ پیش‌فاکتور فروش');}
 function savePreInvoicePdf(size='A4'){openInvoicePrint('printInvoice',size,'ذخیره PDF پیش‌فاکتور فروش');}
 function convertPreInvoice(no){
  const pre=JSON.parse(localStorage.getItem('momenin_pre_invoices')||'[]').find(x=>String(x.no)===String(no));
@@ -641,8 +665,8 @@ function filterSalesReturns(){const q=document.getElementById('returnSearch').va
 function renderSalesReturnRows(items){document.getElementById('returnListRows').innerHTML=salesReturnListRows(items);}
 function editSalesReturn(no){const x=getReturns().find(v=>String(v.no)===String(no));if(!x)return alert('سند پیدا نشد.');renderSalesReturn(x);}
 function deleteSalesReturn(no){if(!confirm('برگشت از فروش شماره '+no+' حذف شود؟'))return;localStorage.setItem('momenin_sales_returns',JSON.stringify(getReturns().filter(x=>String(x.no)!==String(no))));renderSalesReturnList();}
-function viewSalesReturn(no){const x=getReturns().find(v=>String(v.no)===String(no));if(!x)return alert('سند پیدا نشد.');const rows=(x.rows||[]).map((r,i)=>`<tr><td>${i+1}</td><td>${invoiceEscape(r.code)}</td><td>${invoiceEscape(r.name)}</td><td>${r.qty}</td><td>${fmtPrice(r.price)}</td><td>${fmtNum(r.amount)}</td></tr>`).join('');const html=`<div class="print-invoice" id="printReturn"><div class="print-head"><h1>مومنین</h1><div>تأمین و پخش ادویه‌جات</div><h2>رسید برگشت از فروش</h2></div><div class="print-meta"><div>شماره برگشت: <b>${invoiceEscape(x.no)}</b></div><div>تاریخ: <b>${invoiceEscape(x.date||'')}</b></div><div>شماره فاکتور اصلی: <b>${invoiceEscape(x.sourceInvoice)}</b></div><div>شخص: <b>${invoiceEscape(x.personName||'')}</b></div></div><table class="print-table"><thead><tr><th>ردیف</th><th>کد کالا</th><th>شرح کالا</th><th>مقدار برگشت</th><th>قیمت واحد</th><th>مبلغ</th></tr></thead><tbody>${rows}</tbody></table><div class="print-totals"><div class="grand">جمع مبلغ برگشت: ${fmtNum(x.total)}</div></div><div class="print-extra">توضیحات: ${invoiceEscape(x.note||'')}</div><div class="signatures"><span>امضای فروشنده</span><span>امضای مشتری</span></div></div>`;document.getElementById('workspace').innerHTML=`<div class="page"><div class="page-head"><h2>مشاهده برگشت شماره ${invoiceEscape(x.no)}</h2><div><button class="primary" onclick="printReturnView()">چاپ رسید</button> <button class="secondary" onclick="editSalesReturn('${invoiceEscape(x.no)}')">اصلاح</button> <button class="secondary" onclick="renderSalesReturnList()">بازگشت به فهرست</button></div></div>${html}</div>`;}
-function printReturnView(){const area=document.getElementById('printReturn');if(!area)return;const w=window.open('','_blank','width=900,height=700');if(!w)return alert('لطفاً اجازه بازشدن پنجره چاپ را بدهید.');w.document.write(`<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>چاپ برگشت از فروش</title><style>body{font-family:Tahoma;padding:24px}.print-head{text-align:center;border-bottom:2px solid #54258b;padding-bottom:12px}.print-head h1{color:#54258b}.print-meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}.print-table{width:100%;border-collapse:collapse}.print-table th{background:#54258b;color:white}.print-table th,.print-table td{border:1px solid #999;padding:9px;text-align:center}.print-totals{margin:18px 0}.grand{font-weight:bold;font-size:18px}.print-extra{margin-top:15px}.signatures{display:flex;justify-content:space-between;margin-top:65px}.signatures span{width:35%;border-top:1px solid #777;text-align:center;padding-top:8px}</style></head><body>${area.outerHTML}<script>window.onload=()=>window.print()<\/script></body></html>`);w.document.close();}
+function viewSalesReturn(no){const x=getReturns().find(v=>String(v.no)===String(no));if(!x)return alert('سند پیدا نشد.');const rows=(x.rows||[]).map((r,i)=>`<tr><td>${i+1}</td><td>${invoiceEscape(r.code)}</td><td>${invoiceEscape(r.name)}</td><td>${fmtNum(r.qty)}</td><td>${fmtPrice(r.price)}</td><td>${fmtNum(r.amount)}</td></tr>`).join('');const html=`<div class="print-invoice" id="printReturn">${invoiceBrandHeader('رسید برگشت از فروش',{...x,personName:x.personName||''},'شخص','شماره برگشت')}<div class="print-meta"><div>شماره فاکتور اصلی: <b>${invoiceEscape(x.sourceInvoice)}</b></div></div><table class="print-table"><thead><tr><th>ردیف</th><th>کد کالا</th><th>شرح کالا</th><th>مقدار برگشت</th><th>قیمت واحد</th><th>مبلغ</th></tr></thead><tbody>${rows}</tbody></table><div class="print-totals"><div class="grand">جمع مبلغ برگشت: ${fmtNum(x.total)}</div></div><div class="print-extra">توضیحات: ${invoiceEscape(x.note||'')}</div><div class="signatures"><span>امضای فروشنده</span><span>امضای مشتری</span></div></div>`;document.getElementById('workspace').innerHTML=`<div class="page"><div class="page-head"><h2>مشاهده برگشت شماره ${invoiceEscape(x.no)}</h2><div><button class="primary" onclick="printReturnView('A4')">چاپ A4</button> <button class="secondary" onclick="printReturnView('A5')">چاپ A5</button> <button class="secondary" onclick="printReturnView('ROLL')">چاپ رول</button> <button class="secondary" onclick="editSalesReturn('${invoiceEscape(x.no)}')">اصلاح</button> <button class="secondary" onclick="renderSalesReturnList()">بازگشت به فهرست</button></div></div>${html}</div>`;}
+function printReturnView(size='A4'){openInvoicePrint('printReturn',size,'چاپ برگشت از فروش');}
 
 function getPurchases(){return JSON.parse(localStorage.getItem('momenin_purchase_invoices')||'[]');}
 function getPurchaseReturns(){return JSON.parse(localStorage.getItem('momenin_purchase_returns')||'[]');}
@@ -671,8 +695,8 @@ function filterPurchaseReturns(){const q=document.getElementById('returnSearch')
 function renderPurchaseReturnRows(items){document.getElementById('returnListRows').innerHTML=purchaseReturnListRows(items);}
 function editPurchaseReturn(no){const x=getPurchaseReturns().find(v=>String(v.no)===String(no));if(!x)return alert('سند پیدا نشد.');renderPurchaseReturn(x);}
 function deletePurchaseReturn(no){if(!confirm('برگشت از خرید شماره '+no+' حذف شود؟'))return;localStorage.setItem('momenin_purchase_returns',JSON.stringify(getPurchaseReturns().filter(x=>String(x.no)!==String(no))));renderPurchaseReturnList();}
-function viewPurchaseReturn(no){const x=getPurchaseReturns().find(v=>String(v.no)===String(no));if(!x)return alert('سند پیدا نشد.');const rows=(x.rows||[]).map((r,i)=>`<tr><td>${i+1}</td><td>${invoiceEscape(r.code)}</td><td>${invoiceEscape(r.name)}</td><td>${r.qty}</td><td>${fmtPrice(r.price)}</td><td>${fmtNum(r.amount)}</td></tr>`).join('');const html=`<div class="print-invoice" id="printReturn"><div class="print-head"><h1>مومنین</h1><div>تأمین و پخش ادویه‌جات</div><h2>رسید برگشت از خرید</h2></div><div class="print-meta"><div>شماره برگشت: <b>${invoiceEscape(x.no)}</b></div><div>تاریخ: <b>${invoiceEscape(x.date||'')}</b></div><div>شماره فاکتور اصلی: <b>${invoiceEscape(x.sourcePurchaseInvoice)}</b></div><div>شخص: <b>${invoiceEscape(x.personName||'')}</b></div></div><table class="print-table"><thead><tr><th>ردیف</th><th>کد کالا</th><th>شرح کالا</th><th>مقدار برگشت</th><th>قیمت واحد</th><th>مبلغ</th></tr></thead><tbody>${rows}</tbody></table><div class="print-totals"><div class="grand">جمع مبلغ برگشت: ${fmtNum(x.total)}</div></div><div class="print-extra">توضیحات: ${invoiceEscape(x.note||'')}</div><div class="signatures"><span>امضای خریدار</span><span>امضای فروشنده</span></div></div>`;document.getElementById('workspace').innerHTML=`<div class="page"><div class="page-head"><h2>مشاهده برگشت شماره ${invoiceEscape(x.no)}</h2><div><button class="primary" onclick="printPurchaseReturnView()">چاپ رسید</button> <button class="secondary" onclick="editPurchaseReturn('${invoiceEscape(x.no)}')">اصلاح</button> <button class="secondary" onclick="renderPurchaseReturnList()">بازگشت به فهرست</button></div></div>${html}</div>`;}
-function printPurchaseReturnView(){const area=document.getElementById('printReturn');if(!area)return;const w=window.open('','_blank','width=900,height=700');if(!w)return alert('لطفاً اجازه بازشدن پنجره چاپ را بدهید.');w.document.write(`<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>چاپ برگشت از خرید</title><style>body{font-family:Tahoma;padding:24px}.print-head{text-align:center;border-bottom:2px solid #54258b;padding-bottom:12px}.print-head h1{color:#54258b}.print-meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}.print-table{width:100%;border-collapse:collapse}.print-table th{background:#54258b;color:white}.print-table th,.print-table td{border:1px solid #999;padding:9px;text-align:center}.print-totals{margin:18px 0}.grand{font-weight:bold;font-size:18px}.print-extra{margin-top:15px}.signatures{display:flex;justify-content:space-between;margin-top:65px}.signatures span{width:35%;border-top:1px solid #777;text-align:center;padding-top:8px}</style></head><body>${area.outerHTML}<script>window.onload=()=>window.print()<\/script></body></html>`);w.document.close();}
+function viewPurchaseReturn(no){const x=getPurchaseReturns().find(v=>String(v.no)===String(no));if(!x)return alert('سند پیدا نشد.');const rows=(x.rows||[]).map((r,i)=>`<tr><td>${i+1}</td><td>${invoiceEscape(r.code)}</td><td>${invoiceEscape(r.name)}</td><td>${fmtNum(r.qty)}</td><td>${fmtPrice(r.price)}</td><td>${fmtNum(r.amount)}</td></tr>`).join('');const html=`<div class="print-invoice" id="printReturn">${invoiceBrandHeader('رسید برگشت از خرید',{...x,personName:x.personName||''},'شخص','شماره برگشت')}<div class="print-meta"><div>شماره فاکتور اصلی: <b>${invoiceEscape(x.sourcePurchaseInvoice)}</b></div></div><table class="print-table"><thead><tr><th>ردیف</th><th>کد کالا</th><th>شرح کالا</th><th>مقدار برگشت</th><th>قیمت واحد</th><th>مبلغ</th></tr></thead><tbody>${rows}</tbody></table><div class="print-totals"><div class="grand">جمع مبلغ برگشت: ${fmtNum(x.total)}</div></div><div class="print-extra">توضیحات: ${invoiceEscape(x.note||'')}</div><div class="signatures"><span>امضای خریدار</span><span>امضای فروشنده</span></div></div>`;document.getElementById('workspace').innerHTML=`<div class="page"><div class="page-head"><h2>مشاهده برگشت شماره ${invoiceEscape(x.no)}</h2><div><button class="primary" onclick="printPurchaseReturnView('A4')">چاپ A4</button> <button class="secondary" onclick="printPurchaseReturnView('A5')">چاپ A5</button> <button class="secondary" onclick="printPurchaseReturnView('ROLL')">چاپ رول</button> <button class="secondary" onclick="editPurchaseReturn('${invoiceEscape(x.no)}')">اصلاح</button> <button class="secondary" onclick="renderPurchaseReturnList()">بازگشت به فهرست</button></div></div>${html}</div>`;}
+function printPurchaseReturnView(size='A4'){openInvoicePrint('printReturn',size,'چاپ برگشت از خرید');}
 
 
 // دریافت و پرداخت: اسناد مستقل با جستجو، اصلاح، حذف و چاپ
@@ -684,25 +708,37 @@ function nextMoneyNo(kind){
  const used=new Set(all.map(x=>String(x.no)));while(used.has(String(n)))n++;
  return String(n);
 }
+function moneyDocRows(doc){
+ if(Array.isArray(doc?.rows)&&doc.rows.length)return doc.rows.map(r=>({amount:Number(r.amount)||0,method:r.method||'نقدی',reference:r.reference||'',note:r.note||''}));
+ return [{amount:Number(doc?.amount)||0,method:doc?.method||'نقدی',reference:doc?.reference||'',note:doc?.note||''}];
+}
+function moneyRowMarkup(row={},index=0){
+ const methods=['نقدی','کارتخوان','حواله بانکی','چک'];
+ return `<tr class="money-detail-row"><td class="money-row-index">${index+1}</td><td><input class="money-row-amount" type="text" inputmode="decimal" value="${row.amount?fmtNum(row.amount):''}" placeholder="مبلغ" onfocus="numberInputFocus(this)" onblur="numberInputBlur(this);calcMoneyTotal()" oninput="calcMoneyTotal()" style="width:100%;min-width:110px;padding:8px;border:1px solid #c9bddc;border-radius:6px"></td><td><select class="money-row-method" style="width:100%;min-width:105px;padding:8px;border:1px solid #c9bddc;border-radius:6px">${methods.map(m=>`<option ${m===(row.method||'نقدی')?'selected':''}>${m}</option>`).join('')}</select></td><td><input class="money-row-reference" value="${invoiceEscape(row.reference||'')}" placeholder="شماره پیگیری / چک" style="width:100%;min-width:125px;padding:8px;border:1px solid #c9bddc;border-radius:6px"></td><td><input class="money-row-note" value="${invoiceEscape(row.note||'')}" placeholder="شرح این مبلغ" style="width:100%;min-width:120px;padding:8px;border:1px solid #c9bddc;border-radius:6px"></td><td><button type="button" class="secondary" onclick="removeMoneyRow(this)" title="حذف ردیف">حذف</button></td></tr>`;
+}
 function renderMoneyForm(kind,existing=null){
- const key=moneyKey(kind),isEdit=!!existing,title=moneyTitle(kind);
+ const isEdit=!!existing,title=moneyTitle(kind);
  const currentPerson=people.find(p=>String(p.code)===String(existing?.personCode||''));
  const currentPersonName=currentPerson?[currentPerson.title,currentPerson.name,currentPerson.family].filter(Boolean).join(' '):(existing?.personName||'');
+ const rows=isEdit?moneyDocRows(existing):[{amount:0,method:'نقدی',reference:'',note:''}];
  document.getElementById('workspace').innerHTML=`<div class="page">
  <div class="page-head"><h2>${isEdit?'اصلاح سند '+title:'ثبت '+title}</h2><button class="secondary" onclick="renderMoneyList('${title}')">فهرست ${title}‌ها</button></div>
  <div class="fields">
   <div class="field"><label>شماره سند</label><input id="moneyNo" value="${isEdit?invoiceEscape(existing.no):nextMoneyNo(title)}" onkeydown="moneyFormEnter(event)"></div>
   <div class="field"><label>تاریخ</label>${rasPickerMarkup('moneyDate',isEdit?(existing.date||rasToday()):rasToday(),'moneyPersonSearch')}</div>
   <div class="field"><label>جستجوی نام شخص</label><input id="moneyPersonSearch" autocomplete="off" value="${invoiceEscape(currentPersonName)}" placeholder="نام، نام خانوادگی یا کد شخص را جستجو کنید" onfocus="filterMoneyPeople(false)" oninput="filterMoneyPeople(true)" onkeydown="moneyPersonKey(event)"><input type="hidden" id="moneyPersonCode" value="${isEdit?invoiceEscape(existing.personCode||''):''}"><div id="moneyPeopleResults" class="results" style="display:none;max-height:180px"></div></div>
-  <div class="field"><label>مبلغ ${title} (ریال)</label><input id="moneyAmount" type="text" inputmode="decimal" min="0" value="${isEdit?fmtNum(existing.amount):''}" placeholder="مبلغ را وارد کنید" onfocus="numberInputFocus(this)" onblur="numberInputBlur(this)" onkeydown="moneyFormEnter(event)"></div>
-  <div class="field"><label>روش ${title}</label><select id="moneyMethod" onkeydown="moneyFormEnter(event)" style="width:100%;padding:10px;border:1px solid #c9bddc;border-radius:7px;font:14px Tahoma"><option>نقدی</option><option>کارتخوان</option><option>حواله بانکی</option><option>چک</option></select></div>
-  <div class="field"><label>شماره پیگیری / چک</label><input id="moneyRef" value="${isEdit?invoiceEscape(existing.reference||''):''}" placeholder="در صورت نیاز" onkeydown="moneyFormEnter(event)"></div>
-  <div class="field"><label>شرح</label><input id="moneyNote" value="${isEdit?invoiceEscape(existing.note||''):''}" placeholder="توضیحات سند" onkeydown="moneyFormEnter(event)"></div>
  </div>
+ <h3 style="color:#54258b;margin:18px 0 8px">جزئیات مبالغ ${title}</h3>
+ <div style="overflow-x:auto"><table style="width:100%;min-width:690px"><thead><tr><th>ردیف</th><th>مبلغ (ریال)</th><th>روش ${title}</th><th>شماره پیگیری / چک</th><th>شرح</th><th>عملیات</th></tr></thead><tbody id="moneyDetailRows">${rows.map((r,i)=>moneyRowMarkup(r,i)).join('')}</tbody></table></div>
+ <div class="actions" style="justify-content:flex-start"><button type="button" class="secondary" onclick="addMoneyRow()">+ افزودن ردیف مبلغ</button></div>
+ <div class="totalbar"><b>جمع کل ${title}: <span id="moneyTotal">${fmtNum(rows.reduce((a,r)=>a+(Number(r.amount)||0),0))}</span> ریال</b><span>برای هر مبلغ، روش و توضیحات جداگانه وارد کنید.</span></div>
  <div class="actions"><button class="primary" onclick="saveMoneyDoc('${title}','${isEdit?invoiceEscape(existing.no):''}')">ذخیره ${title}</button><button class="secondary" onclick="renderMoneyList('${title}')">انصراف</button></div>
- <p class="status">برای انتخاب شخص، بخشی از نام، نام خانوادگی یا کد را جستجو کنید. سند مستقل ثبت می‌شود و در فهرست قابل مشاهده، اصلاح، حذف و چاپ است.</p></div>`;
- if(isEdit)document.getElementById('moneyMethod').value=existing.method||'نقدی';
+ <p class="status">می‌توانید هر تعداد ردیف مبلغ اضافه کنید. جمع همه ردیف‌ها خودکار محاسبه و به‌عنوان یک سند در حساب شخص ثبت می‌شود.</p></div>`;
+ calcMoneyTotal();
 }
+function addMoneyRow(){const body=document.getElementById('moneyDetailRows');if(!body)return;body.insertAdjacentHTML('beforeend',moneyRowMarkup({},body.querySelectorAll('tr').length));const inputs=body.querySelectorAll('.money-row-amount');if(inputs.length)inputs[inputs.length-1].focus();}
+function removeMoneyRow(button){const body=document.getElementById('moneyDetailRows');if(!body)return;const rows=body.querySelectorAll('tr');if(rows.length<=1)return alert('حداقل یک ردیف باید باقی بماند.');button.closest('tr').remove();body.querySelectorAll('tr').forEach((tr,i)=>tr.querySelector('.money-row-index').textContent=i+1);calcMoneyTotal();}
+function calcMoneyTotal(){const body=document.getElementById('moneyDetailRows');if(!body)return 0;let total=0;body.querySelectorAll('.money-row-amount').forEach(input=>total+=Math.max(0,parseNum(input.value)||0));const out=document.getElementById('moneyTotal');if(out)out.textContent=fmtNum(total);return total;}
 function filterMoneyPeople(clearSelection=true){
  const input=document.getElementById('moneyPersonSearch'),box=document.getElementById('moneyPeopleResults');if(!input||!box)return;
  const q=(input.value||'').trim().toLocaleLowerCase();
@@ -716,25 +752,35 @@ function chooseMoneyPerson(code){
  document.getElementById('moneyPersonCode').value=p.code;
  document.getElementById('moneyPersonSearch').value=[p.title,p.name,p.family].filter(Boolean).join(' ');
  document.getElementById('moneyPeopleResults').style.display='none';
- document.getElementById('moneyAmount').focus();
+ document.querySelector('#moneyDetailRows .money-row-amount')?.focus();
 }
 function moneyPersonKey(e){
- if(e.key==='Enter'){e.preventDefault();const first=document.querySelector('#moneyPeopleResults .result');if(first){const code=(first.getAttribute('onmousedown')||'').match(/'([^']+)'/)?.[1];if(code)chooseMoneyPerson(code);}else document.getElementById('moneyAmount').focus();}
+ if(e.key==='Enter'){e.preventDefault();const first=document.querySelector('#moneyPeopleResults .result');if(first){const code=(first.getAttribute('onmousedown')||'').match(/'([^']+)'/)?.[1];if(code)chooseMoneyPerson(code);}else document.querySelector('#moneyDetailRows .money-row-amount')?.focus();}
  if(e.key==='Escape')document.getElementById('moneyPeopleResults').style.display='none';
 }
-function moneyFormEnter(event){focusNextField(event,['moneyNo','moneyDate','moneyPersonSearch','moneyAmount','moneyMethod','moneyRef','moneyNote']);}
+function moneyFormEnter(event){focusNextField(event,['moneyNo','moneyDate','moneyPersonSearch']);}
 function fillMoneyPerson(){const code=document.getElementById('moneyPersonCode')?.value||'';const p=people.find(x=>String(x.code)===String(code));const name=document.getElementById('moneyPersonSearch');if(name)name.value=p?[p.title,p.name,p.family].filter(Boolean).join(' '):'';}
 
 function saveMoneyDoc(kind,editNo){
  const key=moneyKey(kind),no=document.getElementById('moneyNo').value.trim();
  const code=document.getElementById('moneyPersonCode').value.trim(),p=people.find(x=>String(x.code)===code);
- const amount=parseNum(document.getElementById('moneyAmount').value);
  if(!no)return alert('شماره سند را وارد کنید.');
  if(!p)return alert('لطفاً کد شخص را از فهرست اشخاص انتخاب کنید.');
- if(amount<=0)return alert('مبلغ باید بیشتر از صفر باشد.');
+ const rows=[];let invalid=false;
+ document.querySelectorAll('#moneyDetailRows tr').forEach(tr=>{
+  const amount=parseNum(tr.querySelector('.money-row-amount').value)||0;
+  const method=tr.querySelector('.money-row-method').value;
+  const reference=tr.querySelector('.money-row-reference').value.trim();
+  const note=tr.querySelector('.money-row-note').value.trim();
+  if(amount<0)invalid=true;
+  if(amount>0||reference||note)rows.push({amount,method,reference,note});
+ });
+ if(invalid)return alert('مبلغ هر ردیف نمی‌تواند منفی باشد.');
+ if(!rows.length||rows.every(r=>r.amount<=0))return alert('حداقل مبلغ یک ردیف را وارد کنید.');
+ const amount=rows.reduce((sum,r)=>sum+r.amount,0);
  const all=JSON.parse(localStorage.getItem(key)||'[]');
  if(all.some(x=>String(x.no)===no&&String(x.no)!==String(editNo||'')))return alert('این شماره سند قبلاً ثبت شده است.');
- const doc={no,date:document.getElementById('moneyDate').value.trim(),personCode:p.code,personName:[p.title,p.name,p.family].filter(Boolean).join(' '),amount,method:document.getElementById('moneyMethod').value,reference:document.getElementById('moneyRef').value.trim(),note:document.getElementById('moneyNote').value.trim(),createdAt:new Date().toISOString()};
+ const doc={no,date:document.getElementById('moneyDate').value.trim(),personCode:p.code,personName:[p.title,p.name,p.family].filter(Boolean).join(' '),amount,rows,method:rows[0].method,reference:rows[0].reference,note:rows.map(r=>r.note).filter(Boolean).join(' | '),createdAt:new Date().toISOString()};
  if(editNo){const i=all.findIndex(x=>String(x.no)===String(editNo));if(i<0)return alert('سند برای اصلاح پیدا نشد.');all[i]=doc;}else all.push(doc);
  localStorage.setItem(key,JSON.stringify(all));
  const seqKey=key+'_seq';localStorage.setItem(seqKey,String(Math.max(Number(localStorage.getItem(seqKey)||1000),Number(no)||1000)));
@@ -749,11 +795,11 @@ function renderMoneyList(kind){
 }
 function moneyRows(kind,items){
  if(!items.length)return '<tr><td colspan="7" class="empty">سندی ثبت نشده است.</td></tr>';
- return items.map(x=>`<tr onclick="viewMoneyDoc('${kind}','${invoiceEscape(x.no)}')" style="cursor:pointer"><td>${invoiceEscape(x.no)}</td><td>${invoiceEscape(x.date||'')}</td><td>${invoiceEscape(x.personCode||'')}</td><td>${invoiceEscape(x.personName||'')}</td><td>${invoiceEscape(x.method||'')}</td><td>${fmtNum(x.amount)}</td><td><button class="secondary" onclick="event.stopPropagation();editMoneyDoc('${kind}','${invoiceEscape(x.no)}')">اصلاح</button> <button class="secondary" onclick="event.stopPropagation();deleteMoneyDoc('${kind}','${invoiceEscape(x.no)}')">حذف</button></td></tr>`).join('');
+ return items.map(x=>`<tr onclick="viewMoneyDoc('${kind}','${invoiceEscape(x.no)}')" style="cursor:pointer"><td>${invoiceEscape(x.no)}</td><td>${invoiceEscape(x.date||'')}</td><td>${invoiceEscape(x.personCode||'')}</td><td>${invoiceEscape(x.personName||'')}</td><td>${invoiceEscape(Array.from(new Set(expenseDocRows(x).map(r=>r.method))).join('، '))}</td><td>${fmtNum(x.amount)}</td><td><button class="secondary" onclick="event.stopPropagation();editMoneyDoc('${kind}','${invoiceEscape(x.no)}')">اصلاح</button> <button class="secondary" onclick="event.stopPropagation();deleteMoneyDoc('${kind}','${invoiceEscape(x.no)}')">حذف</button></td></tr>`).join('');
 }
 function filterMoneyList(kind){
  const q=document.getElementById('moneySearch').value.trim().toLowerCase();
- const all=JSON.parse(localStorage.getItem(moneyKey(kind))||'[]').slice().reverse().filter(x=>[x.no,x.personCode,x.personName,x.reference].some(v=>String(v||'').toLowerCase().includes(q)));
+ const all=JSON.parse(localStorage.getItem(moneyKey(kind))||'[]').slice().reverse().filter(x=>[x.no,x.personCode,x.personName,...moneyDocRows(x).flatMap(r=>[r.reference,r.method,r.note])].some(v=>String(v||'').toLowerCase().includes(q)));
  document.getElementById('moneyRows').innerHTML=moneyRows(kind,all);
 }
 function editMoneyDoc(kind,no){
@@ -768,25 +814,21 @@ function deleteMoneyDoc(kind,no){
 function viewMoneyDoc(kind,no){
  const x=JSON.parse(localStorage.getItem(moneyKey(kind))||'[]').find(v=>String(v.no)===String(no));
  if(!x)return alert('سند پیدا نشد.');
- const html=`<div class="print-invoice" id="printMoneyDoc"><div class="print-head"><h1>مومنین</h1><div>تأمین و پخش ادویه‌جات</div><h2>رسید ${kind}</h2></div>
- <div class="print-meta"><div>شماره سند: <b>${invoiceEscape(x.no)}</b></div><div>تاریخ: <b>${invoiceEscape(x.date||'')}</b></div><div>شخص: <b>${invoiceEscape(x.personName||'')}</b></div><div>کد شخص: <b>${invoiceEscape(x.personCode||'')}</b></div><div>روش: <b>${invoiceEscape(x.method||'')}</b></div><div>شماره پیگیری / چک: <b>${invoiceEscape(x.reference||'')}</b></div></div>
- <div class="totalbar"><b>مبلغ ${kind}: ${fmtNum(x.amount)} ریال</b></div><div class="print-extra">شرح: ${invoiceEscape(x.note||'')}</div><div class="signatures"><span>امضای تحویل‌دهنده</span><span>امضای دریافت‌کننده</span></div></div>`;
- document.getElementById('workspace').innerHTML=`<div class="page"><div class="page-head"><h2>رسید ${kind} شماره ${invoiceEscape(x.no)}</h2><div><button class="primary" onclick="printMoneyDoc()">چاپ رسید</button> <button class="secondary" onclick="editMoneyDoc('${kind}','${invoiceEscape(x.no)}')">اصلاح</button> <button class="secondary" onclick="renderMoneyList('${kind}')">بازگشت</button></div></div>${html}</div>`;
+ const details=moneyDocRows(x);
+ const rows=details.map((r,i)=>`<tr><td>${i+1}</td><td>${fmtNum(r.amount)}</td><td>${invoiceEscape(r.method)}</td><td>${invoiceEscape(r.reference||'')}</td><td>${invoiceEscape(r.note||'')}</td></tr>`).join('');
+ const title=`رسید ${kind}`;
+ const html=`<div class="print-invoice" id="printMoneyDoc">${invoiceBrandHeader(title,x,'طرف حساب','شماره سند')}
+ <table class="print-table"><thead><tr><th>ردیف</th><th>مبلغ (ریال)</th><th>روش ${kind}</th><th>شماره پیگیری / چک</th><th>شرح</th></tr></thead><tbody>${rows}</tbody></table>
+ <div class="print-totals"><div class="grand">جمع کل ${kind}: <b>${fmtNum(x.amount)} ریال</b></div></div><div class="signatures"><span>امضای ${kind==='دریافت'?'پرداخت‌کننده':'تحویل‌دهنده'}</span><span>امضای ${kind==='دریافت'?'دریافت‌کننده':'پرداخت‌کننده'}</span></div></div>`;
+ document.getElementById('workspace').innerHTML=`<div class="page"><div class="page-head"><h2>رسید ${kind} شماره ${invoiceEscape(x.no)}</h2><div><button class="primary" onclick="openInvoicePrint('printMoneyDoc','A4','${title}')">چاپ</button> <button class="secondary" onclick="openInvoicePrint('printMoneyDoc','A5','${title}')">چاپ A5</button> <button class="secondary" onclick="openInvoicePrint('printMoneyDoc','ROLL','${title}')">چاپ رول</button> <button class="secondary" onclick="editMoneyDoc('${kind}','${invoiceEscape(x.no)}')">اصلاح</button> <button class="secondary" onclick="renderMoneyList('${kind}')">بازگشت</button></div></div>${html}</div>`;
 }
-function printMoneyDoc(){
- const area=document.getElementById('printMoneyDoc');if(!area)return;
- const w=window.open('','_blank','width=900,height=700');if(!w)return alert('لطفاً اجازه بازشدن پنجره چاپ را بدهید.');
- w.document.write(`<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>چاپ رسید</title><style>body{font-family:Tahoma;padding:24px}.print-head{text-align:center;border-bottom:2px solid #54258b;padding-bottom:12px}.print-head h1{color:#54258b}.print-meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}.totalbar{background:#f1ebfa;padding:14px;margin-top:18px}.print-extra{margin-top:18px}.signatures{display:flex;justify-content:space-between;margin-top:65px}.signatures span{width:35%;border-top:1px solid #777;text-align:center;padding-top:8px}</style></head><body>${area.outerHTML}<script>window.onload=()=>window.print()<\/script></body></html>`);
- w.document.close();
-}
-
-
+function printMoneyDoc(){openInvoicePrint('printMoneyDoc','A4','رسید دریافت و پرداخت');}
 
 
 // تنظیمات فروشگاه و پشتیبان‌گیری امن اطلاعات
 function appProfile(){try{return JSON.parse(localStorage.getItem('momenin_profile')||'{}')}catch(e){return {};}}
 function renderAppSettings(){
- const p=appProfile(),esc=invoiceEscape;
+ const p=appProfile(),esc=invoiceEscape,hasRecovery=!!localStorage.getItem('momenin_recovery_questions_v1');
  document.getElementById('workspace').innerHTML=`<div class="page"><div class="page-head"><h2>تنظیمات فروشگاه</h2><button class="secondary" onclick="home()">صفحه اصلی</button></div>
  <h3 style="color:#54258b">مشخصات فروشگاه</h3><div class="fields">
  <div class="field"><label>نام فروشگاه</label><input id="shopName" value="${esc(p.name||'مومنین')}"></div>
@@ -795,15 +837,69 @@ function renderAppSettings(){
  <div class="field"><label>نشانی</label><input id="shopAddress" value="${esc(p.address||'')}"></div>
  <div class="field"><label>واحد پول</label><select id="shopCurrency" style="width:100%;padding:10px;border:1px solid #c9bddc;border-radius:7px;font:14px Tahoma"><option value="ریال" ${p.currency!=='تومان'?'selected':''}>ریال</option><option value="تومان" ${p.currency==='تومان'?'selected':''}>تومان</option></select></div>
  </div><div class="actions"><button class="primary" onclick="saveAppSettings()">ذخیره مشخصات فروشگاه</button><button class="secondary" onclick="renderBackupCenter()">پشتیبان‌گیری و بازیابی</button></div>
- <div class="status" style="line-height:2;text-align:right">این نسخه بدون سرور کار می‌کند. اطلاعات هر دستگاه جداگانه ذخیره می‌شود؛ برای انتقال اطلاعات بین موبایل و لپ‌تاپ از فایل پشتیبان JSON استفاده کنید.</div></div>`;
+ <hr style="border:0;border-top:1px solid #ddd;margin:22px 0"><h3 style="color:#54258b">امنیت و رمز ورود</h3>
+ <p style="line-height:1.9">رمز فعلی نمایش داده نمی‌شود. برای تغییر آن، رمز فعلی را وارد کنید. پرسش‌های بازیابی فقط یک‌بار ثبت می‌شوند و بعداً قابل تغییر نیستند.</p>
+ <div class="fields"><div class="field"><label>رمز فعلی</label><input id="settingsCurrentPassword" type="password" autocomplete="current-password"></div>
+ <div class="field"><label>رمز جدید (حداقل ۸ نویسه)</label><input id="settingsNewPassword" type="password" autocomplete="new-password"></div>
+ <div class="field"><label>تکرار رمز جدید</label><input id="settingsConfirmPassword" type="password" autocomplete="new-password"></div></div>
+ <div class="actions"><button class="primary" onclick="changeLoginPassword()">تغییر رمز ورود</button><button class="secondary" onclick="toggleSettingsPasswords()">نمایش / مخفی‌کردن رمزها</button></div>
+ <div style="margin-top:16px;padding:12px;background:#f6f1ff;border-radius:9px;line-height:1.9"><b>پرسش‌های بازیابی رمز:</b><p>۱. نام دبیرستان<br>۲. شماره تلفن شخص معرفی‌شده<br>۳. نام پدر و مادر</p><p>${hasRecovery?'پاسخ‌های بازیابی قبلاً ثبت شده‌اند و از داخل برنامه قابل تغییر نیستند. برای تعریف دوباره، از صفحه ورود گزینه «تنظیم دوباره قفل همین نسخه آزمایشی» را انتخاب کنید.':'برای بازیابی رمز در صورت فراموشی، پاسخ هر سه پرسش را ثبت کنید. پاسخ‌ها را در همین دستگاه وارد کنید و در گفتگو برای کسی نفرستید.'}</p><div class="actions"><button class="secondary" onclick="setupRecoveryQuestions()" ${hasRecovery?'disabled':''}>${hasRecovery?'پرسش‌ها ثبت شده‌اند':'ثبت سه پاسخ بازیابی'}</button></div></div>
+ <div class="status" style="line-height:2;text-align:right">این نسخه بدون سرور کار می‌کند. اطلاعات هر دستگاه جداگانه ذخیره می‌شود؛ برای انتقال اطلاعات بین موبایل و لپ‌تاپ از فایل پشتیبان JSON استفاده کنید. عملیات پشتیبان‌گیری و بازیابی به رمز ورود نیاز ندارد.</div></div>`;
 }
-function saveAppSettings(){
- const p={name:document.getElementById('shopName').value.trim()||'حسابداری مومنین',tagline:document.getElementById('shopTagline').value.trim(),phone:document.getElementById('shopPhone').value.trim(),address:document.getElementById('shopAddress').value.trim(),currency:document.getElementById('shopCurrency').value};
- localStorage.setItem('momenin_profile',JSON.stringify(p));alert('مشخصات فروشگاه ذخیره شد.');renderAppSettings();
+function toggleSettingsPasswords(){['settingsCurrentPassword','settingsNewPassword','settingsConfirmPassword'].forEach(id=>{const x=document.getElementById(id);if(x)x.type=x.type==='password'?'text':'password';});}
+async function changeLoginPassword(){
+ const current=document.getElementById('settingsCurrentPassword').value,newPw=document.getElementById('settingsNewPassword').value,confirmPw=document.getElementById('settingsConfirmPassword').value;
+ try{if(!current||newPw.length<8)throw new Error('رمز فعلی را وارد کنید و رمز جدید حداقل ۸ نویسه داشته باشد.');if(newPw!==confirmPw)throw new Error('تکرار رمز جدید یکسان نیست.');const salt=localStorage.getItem('momenin_login_salt_v1');if(!salt||await momeninDigest(current,salt)!==localStorage.getItem('momenin_login_verifier_v1'))throw new Error('رمز فعلی نادرست است.');localStorage.setItem('momenin_login_verifier_v1',await momeninDigest(newPw,salt));alert('رمز ورود با موفقیت تغییر کرد.');renderAppSettings();}catch(e){alert(e.message||'تغییر رمز انجام نشد.');}
 }
+async function setupRecoveryQuestions(){
+ const KEY='momenin_recovery_questions_v1';
+ if(localStorage.getItem(KEY))return alert('پاسخ‌های بازیابی قبلاً ثبت شده‌اند و قابل تغییر نیستند.');
+ const prompts=['پاسخ پرسش ۱ ـ نام دبیرستان:','پاسخ پرسش ۲ ـ شماره تلفن شخص معرفی‌شده:','پاسخ پرسش ۳ ـ نام پدر و مادر:'];
+ const answers=[];
+ for(let i=0;i<prompts.length;i++){const a=prompt(prompts[i]);if(a===null)return;const n=normalizeRecoveryAnswer(a);if(!n) return alert('هر سه پاسخ باید تکمیل شوند.');answers.push(n);}
+ if(!crypto?.getRandomValues)return alert('مرورگر امکان ثبت امن پاسخ‌ها را ندارد.');
+ try{const saved=[];for(const answer of answers){const salt=Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('');saved.push({salt,verifier:await momeninDigest(answer,salt)});}localStorage.setItem(KEY,JSON.stringify({version:1,questions:['نام دبیرستان','شماره تلفن شخص معرفی‌شده','نام پدر و مادر'],answers:saved}));alert('هر سه پاسخ بازیابی با موفقیت ثبت شد. این پاسخ‌ها قابل تغییر نیستند.');renderAppSettings();}catch(e){alert(e.message||'ثبت پاسخ‌ها انجام نشد.');}
+}
+function normalizeRecoveryAnswer(value){
+ // Canonical form used for both saving and checking answers.
+ return String(value??'').normalize('NFKC').toLowerCase()
+  .replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/[أإآٱ]/g,'ا')
+  .replace(/[ةۀ]/g,'ه')
+  .replace(/[۰-۹]/g,d=>String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d)))
+  .replace(/[٠-٩]/g,d=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)))
+  .replace(/[\u064B-\u065F\u0670]/g,'')
+  .replace(/[\s\-()_.,،؛:؛+\u200c\u200d\u200e\u200f]/g,'').trim();
+}
+function recoveryAnswerCandidates(value, allowSmallTypo=false){
+ const raw=String(value??'').normalize('NFKC').toLowerCase();
+ // Keep the original normalization so answers registered by earlier builds remain valid.
+ const legacy=raw.replace(/[۰-۹]/g,d=>String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d)))
+  .replace(/[٠-٩]/g,d=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))).replace(/[\s\-()]/g,'').trim();
+ const canonical=normalizeRecoveryAnswer(value);
+ const variants=new Set([legacy,canonical,raw]);
+ for(const seed of [legacy,canonical,raw]){
+  variants.add(seed.replace(/[ی]/g,'ي').replace(/ک/g,'ك'));
+  variants.add(seed.replace(/[يى]/g,'ی').replace(/ك/g,'ک'));
+ }
+ // For the two name-based questions only: tolerate one accidental extra character
+ // or one adjacent transposition. The phone-number question remains digit-exact.
+ if(allowSmallTypo){
+  for(const seed of [canonical,legacy]){
+   if(!seed || seed.length>40) continue;
+   for(let i=0;i<seed.length;i++){
+    variants.add(seed.slice(0,i)+seed.slice(i+1));
+    if(i+1<seed.length && seed[i]!==seed[i+1]){
+     variants.add(seed.slice(0,i)+seed[i+1]+seed[i]+seed.slice(i+2));
+    }
+   }
+  }
+ }
+ return [...variants].filter(Boolean);
+}
+
 function collectAppBackup(){
  const data={app:'Momenin Accounting',formatVersion:1,createdAt:new Date().toISOString(),data:{}};
- for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('momenin_')&&k!=='momenin_pre_restore_backup')data.data[k]=localStorage.getItem(k);}
+ for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('momenin_')&&k!=='momenin_pre_restore_backup'&&!['momenin_login_verifier_v1','momenin_login_salt_v1','momenin_recovery_verifier_v1','momenin_recovery_salt_v1','momenin_recovery_questions_v1','momenin_recovery_failures_v1','momenin_recovery_lock_until_v1'].includes(k))data.data[k]=localStorage.getItem(k);}
  return data;
 }
 async function downloadAppBackup(){
@@ -945,12 +1041,14 @@ function filterGoodsReport(){
 
 function renderInvoiceProfitPicker(){
  const sales=reportDocs('momenin_sales_invoices').slice().reverse();
- reportShell('سود فاکتور خاص',`<div class="fields"><div class="field" style="grid-column:span 2"><label>انتخاب شماره فاکتور فروش</label><select id="profitInvoice" style="width:100%;padding:11px;border:1px solid #c9bddc;border-radius:7px;font:14px Tahoma">${sales.map(x=>`<option value="${invoiceEscape(x.no)}">فاکتور ${invoiceEscape(x.no)} ـ ${invoiceEscape(x.personName||'')} ـ ${invoiceEscape(x.date||'')}</option>`).join('')}</select></div></div><div class="actions"><button class="primary" onclick="buildInvoiceProfit()">محاسبه سود</button><button class="secondary" onclick="printReport()">چاپ گزارش</button></div><div id="reportOutput">${sales.length?'':'<p class="empty">هنوز فاکتور فروشی ثبت نشده است.</p>'}</div>`);
- if(sales.length)buildInvoiceProfit();
+ reportShell('سود فاکتور خاص',`<div class="fields"><div class="field" style="grid-column:span 2"><label>شماره فاکتور فروش را وارد کنید</label><input id="profitInvoice" type="text" inputmode="numeric" autocomplete="off" placeholder="شماره فاکتور را تایپ کنید" onkeydown="if(event.key==='Enter'){event.preventDefault();buildInvoiceProfit()}" style="width:100%;padding:11px;border:1px solid #c9bddc;border-radius:7px;font:14px Tahoma"></div></div><div class="actions"><button class="primary" onclick="buildInvoiceProfit()">محاسبه سود</button><button class="secondary" onclick="printReport()">چاپ گزارش</button></div><div id="reportOutput"><p class="status">شماره فاکتور فروش را وارد کنید و «محاسبه سود» را بزنید. ${sales.length?'تعداد فاکتورهای ثبت‌شده: '+sales.length:''}</p></div>`);
+ document.getElementById('profitInvoice')?.focus();
 }
 function buildInvoiceProfit(){
- const no=document.getElementById('profitInvoice')?.value;if(!no)return;
- const x=reportDocs('momenin_sales_invoices').find(v=>String(v.no)===String(no));if(!x)return;
+ const rawNo=document.getElementById('profitInvoice')?.value?.trim();if(!rawNo)return alert('لطفاً شماره فاکتور فروش را وارد کنید.');
+ const normNo=v=>String(v??'').replace(/[۰-۹]/g,d=>String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d))).replace(/[٠-٩]/g,d=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))).trim();
+ const no=normNo(rawNo);
+ const x=reportDocs('momenin_sales_invoices').find(v=>normNo(v.no)===no);if(!x){document.getElementById('reportOutput').innerHTML='<p class="empty">فاکتور فروش با این شماره پیدا نشد. شماره را بررسی کنید.</p>';return;}
  const purchases=reportDocs('momenin_purchase_invoices'),goodsNow=JSON.parse(localStorage.getItem('momenin_goods')||'[]');
  let cost=0,detail=[];
  (x.rows||[]).forEach(r=>{
@@ -978,34 +1076,52 @@ function buildBalanceReport(){
  const list=rows.filter(x=>x.balance!==0);
  document.getElementById('reportOutput').innerHTML=`<div id="reportPrintArea"><h3>فهرست بدهکاران و بستانکاران</h3><div style="overflow:auto"><table><thead><tr><th>کد</th><th>نام شخص</th><th>بدهکار</th><th>بستانکار</th><th>مانده</th><th>وضعیت</th></tr></thead><tbody>${list.length?list.map(x=>`<tr onclick="renderPersonLedger('${invoiceEscape(x.code)}','${invoiceEscape(from)}','${invoiceEscape(to)}')" style="cursor:pointer" title="مشاهده جزئیات دفتر حساب"><td>${invoiceEscape(x.code)}</td><td>${invoiceEscape([x.title,x.name,x.family].filter(Boolean).join(' '))}</td><td>${reportMoney(x.debit)}</td><td>${reportMoney(x.credit)}</td><td>${reportMoney(Math.abs(x.balance))}</td><td>${x.balance>0?'بدهکار':x.balance<0?'بستانکار':'تسویه'}</td></tr>`).join(''):'<tr><td colspan="6" class="empty">مانده‌ای وجود ندارد.</td></tr>'}</tbody></table></div><div class="totalbar"><b>تعداد بدهکار/بستانکار: ${list.length}</b><b>جمع بدهکار: ${reportMoney(rows.reduce((a,x)=>a+x.debit,0))}</b><b>جمع بستانکار: ${reportMoney(rows.reduce((a,x)=>a+x.credit,0))}</b></div></div>`;
 }
+function brandedPrintHeader(title,meta=''){
+ const profile=appProfile();
+ return `<header class="unified-print-head"><div class="unified-print-info"><div class="unified-print-name">عطاری مومنین</div><div>تأمین و پخش ادویه‌جات</div>${profile.phone?`<div>تلفن: ${invoiceEscape(profile.phone)}</div>`:''}${profile.address?`<div>نشانی: ${invoiceEscape(profile.address)}</div>`:''}</div><div class="unified-print-logo"><img src="${MOMENIN_PRINT_LOGO}" alt="لوگوی مومنین"><b>MORTEZA</b></div><div class="unified-print-title"><h2>${invoiceEscape(title)}</h2>${meta}</div></header>`;
+}
+function unifiedPrintStyles(){return `<style>@page{size:auto;margin:10mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}html,body{margin:0;padding:0;background:#fff;color:#282039}body{font-family:Tahoma,Arial,sans-serif;direction:rtl;padding:4mm;font-size:12px}.unified-print-head{display:grid;grid-template-columns:1fr 27mm 1fr;align-items:center;gap:5mm;border:1px solid #54258b;border-bottom:2px solid #54258b;border-radius:2mm;padding:3mm;margin-bottom:6mm;break-inside:avoid;page-break-inside:avoid;color:#54258b}.unified-print-info{font-size:10px;line-height:1.8}.unified-print-name{font-size:19px;font-weight:bold}.unified-print-logo{text-align:center}.unified-print-logo img{display:block;width:24mm;height:24mm;object-fit:contain;margin:auto}.unified-print-logo b{font:800 8px Arial;letter-spacing:1.5px}.unified-print-title{text-align:center;color:#54258b}.unified-print-title h2{font-size:18px;margin:0 0 4px}.unified-print-title div{font-size:10px;line-height:1.7}h1,h2,h3{color:#54258b}table{width:100%;border-collapse:collapse;margin:12px 0}th{background:#eee8ff!important;color:#54258b!important}th,td{border:1px solid #9c8bb4;padding:6px;text-align:center;font-size:11px}.totalbar,.summary{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding:10px;background:#eee8ff;border:1px solid #cfc5df;margin:10px 0}.page-head{border-bottom:1px solid #cfc5df;padding-bottom:8px;margin-bottom:10px}.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.field{margin:4px}.actions,button,.no-print{display:none!important}.print-invoice{border:0!important}}</style>`;}
 function printReport(){
  const area=document.getElementById('reportPrintArea');if(!area)return alert('ابتدا گزارش را تهیه کنید.');
  const w=window.open('','_blank','width=1000,height=750');if(!w)return alert('لطفاً اجازه بازشدن پنجره چاپ را بدهید.');
- w.document.write(`<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>چاپ گزارش</title><style>body{font-family:Tahoma;padding:20px;color:#282039}h3{text-align:center;color:#54258b}table{width:100%;border-collapse:collapse;margin:15px 0}th{background:#54258b;color:white}th,td{border:1px solid #aaa;padding:7px;text-align:center;font-size:12px}.totalbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:12px;background:#f1ebfa;margin-top:12px}.print-meta{display:grid;grid-template-columns:1fr 1fr;gap:10px}.status{font-size:11px;color:#555}</style></head><body>${area.outerHTML}<script>window.onload=()=>window.print()<\/script></body></html>`);w.document.close();
+ w.document.write(`<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>چاپ گزارش</title>${unifiedPrintStyles()}</head><body>${brandedPrintHeader('گزارش حسابداری')}<main>${area.outerHTML}</main><script>window.onload=()=>window.print()<\/script></body></html>`);w.document.close();
 }
 
 // مدیریت هزینه‌های جاری فروشگاه
 function expenseDocs(){return JSON.parse(localStorage.getItem('momenin_expenses')||'[]');}
 function nextExpenseNo(){const all=expenseDocs();let n=Number(localStorage.getItem('momenin_expenses_seq')||2000)+1;const used=new Set(all.map(x=>String(x.no)));while(used.has(String(n)))n++;return String(n);}
+function expenseDocRows(doc){
+ if(Array.isArray(doc?.rows)&&doc.rows.length)return doc.rows.map(r=>({amount:Number(r.amount)||0,method:r.method||'نقدی',reference:r.reference||'',note:r.note||''}));
+ return [{amount:Number(doc?.amount)||0,method:doc?.method||'نقدی',reference:doc?.reference||'',note:doc?.note||''}];
+}
+function expenseRowMarkup(row={},index=0){
+ const methods=['نقدی','کارتخوان','حواله بانکی','چک'];
+ return `<tr class="expense-detail-row"><td class="expense-row-index">${index+1}</td><td><input class="expense-row-amount" type="text" inputmode="decimal" value="${row.amount?fmtNum(row.amount):''}" placeholder="مبلغ" onfocus="numberInputFocus(this)" onblur="numberInputBlur(this);calcExpenseTotal()" oninput="calcExpenseTotal()" style="width:100%;min-width:110px;padding:8px;border:1px solid #c9bddc;border-radius:6px"></td><td><select class="expense-row-method" style="width:100%;min-width:105px;padding:8px;border:1px solid #c9bddc;border-radius:6px">${methods.map(m=>`<option ${m===(row.method||'نقدی')?'selected':''}>${m}</option>`).join('')}</select></td><td><input class="expense-row-reference" value="${invoiceEscape(row.reference||'')}" placeholder="شماره پیگیری / چک" style="width:100%;min-width:125px;padding:8px;border:1px solid #c9bddc;border-radius:6px"></td><td><input class="expense-row-note" value="${invoiceEscape(row.note||'')}" placeholder="شرح این مبلغ" style="width:100%;min-width:120px;padding:8px;border:1px solid #c9bddc;border-radius:6px"></td><td><button type="button" class="secondary" onclick="removeExpenseRow(this)" title="حذف ردیف">حذف</button></td></tr>`;
+}
 function renderExpenseForm(existing=null){
  const edit=!!existing;
- const cats=['حقوق کارمندها','اجاره','آب و برق و گاز','حمل و نقل','بسته‌بندی','خرید لوازم و تجهیزات','تعمیرات','پذیرایی','سایر'];const recipientCode=existing?.recipientCode||people.find(p=>[p.title,p.name,p.family].filter(Boolean).join(' ')===existing?.recipient)?.code||'';
+ const cats=['حقوق کارمندها','اجاره','آب و برق و گاز','حمل و نقل','بسته‌بندی','خرید لوازم و تجهیزات','تعمیرات','پذیرایی','سایر'];
+ const recipientCode=existing?.recipientCode||people.find(p=>[p.title,p.name,p.family].filter(Boolean).join(' ')===existing?.recipient)?.code||'';
+ const rows=edit?expenseDocRows(existing):[{amount:0,method:'نقدی',reference:'',note:''}];
  document.getElementById('workspace').innerHTML=`<div class="page">
  <div class="page-head"><h2>${edit?'اصلاح هزینه شماره '+invoiceEscape(existing.no):'ثبت هزینه جدید'}</h2><button class="secondary" onclick="renderExpenseList()">فهرست هزینه‌ها</button></div>
  <div class="fields">
   <div class="field"><label>شماره هزینه</label><input id="expenseNo" value="${edit?invoiceEscape(existing.no):nextExpenseNo()}" onkeydown="expenseFormEnter(event)"></div>
   <div class="field"><label>تاریخ</label>${rasPickerMarkup('expenseDate',edit?(existing.date||rasToday()):rasToday(),'expenseCategory')}</div>
   <div class="field"><label>دسته‌بندی هزینه</label><select id="expenseCategory" onkeydown="expenseFormEnter(event)" style="width:100%;padding:10px;border:1px solid #c9bddc;border-radius:7px;font:14px Tahoma">${cats.map(c=>`<option ${edit&&existing.category===c?'selected':''}>${c}</option>`).join('')}</select></div>
-  <div class="field"><label>نام دریافت‌کننده / شخص</label><input id="expenseRecipientSearch" autocomplete="off" value="${invoiceEscape((p=>p?[p.title,p.name,p.family].filter(Boolean).join(' '):'')(people.find(p=>String(p.code)===String(recipientCode))||null))}" placeholder="نام، نام خانوادگی یا کد شخص را جستجو کنید" onfocus="filterExpensePeople(false)" oninput="filterExpensePeople(true)" onkeydown="expenseRecipientKey(event)"><input type="hidden" id="expenseRecipient" value="${invoiceEscape(recipientCode)}"><div id="expensePeopleResults" class="results" style="display:none;max-height:180px"></div></div>
-  <div class="field"><label>مبلغ هزینه (ریال)</label><input id="expenseAmount" type="text" inputmode="decimal" min="0" value="${edit?fmtNum(existing.amount):''}" placeholder="مبلغ را وارد کنید" onfocus="numberInputFocus(this)" onblur="numberInputBlur(this)" onkeydown="expenseFormEnter(event)"></div>
-  <div class="field"><label>روش پرداخت</label><select id="expenseMethod" onkeydown="expenseFormEnter(event)" style="width:100%;padding:10px;border:1px solid #c9bddc;border-radius:7px;font:14px Tahoma"><option>نقدی</option><option>کارتخوان</option><option>حواله بانکی</option><option>چک</option></select></div>
-  <div class="field"><label>شماره پیگیری / چک</label><input id="expenseRef" value="${edit?invoiceEscape(existing.reference||''):''}" placeholder="در صورت نیاز" onkeydown="expenseFormEnter(event)"></div>
-  <div class="field"><label>شرح هزینه</label><input id="expenseNote" value="${edit?invoiceEscape(existing.note||''):''}" placeholder="توضیحات تکمیلی" onkeydown="expenseFormEnter(event)"></div>
+  <div class="field"><label>نام دریافت‌کننده / شخص</label><input id="expenseRecipientSearch" autocomplete="off" value="${invoiceEscape((p=>p?[p.title,p.name,p.family].filter(Boolean).join(' '):'')(people.find(p=>String(p.code)===String(recipientCode))||null)||existing?.recipient||'')}" placeholder="نام، نام خانوادگی یا کد شخص را جستجو کنید" onfocus="filterExpensePeople(false)" oninput="filterExpensePeople(true)" onkeydown="expenseRecipientKey(event)"><input type="hidden" id="expenseRecipient" value="${invoiceEscape(recipientCode)}"><div id="expensePeopleResults" class="results" style="display:none;max-height:180px"></div></div>
  </div>
+ <h3 style="color:#54258b;margin:18px 0 8px">جزئیات مبالغ هزینه</h3>
+ <div style="overflow-x:auto"><table style="width:100%;min-width:690px"><thead><tr><th>ردیف</th><th>مبلغ (ریال)</th><th>روش پرداخت</th><th>شماره پیگیری / چک</th><th>شرح هزینه</th><th>عملیات</th></tr></thead><tbody id="expenseDetailRows">${rows.map((r,i)=>expenseRowMarkup(r,i)).join('')}</tbody></table></div>
+ <div class="actions" style="justify-content:flex-start"><button type="button" class="secondary" onclick="addExpenseRow()">+ افزودن ردیف هزینه</button></div>
+ <div class="totalbar"><b>جمع کل هزینه: <span id="expenseTotal">${fmtNum(rows.reduce((a,r)=>a+(Number(r.amount)||0),0))}</span> ریال</b><span>برای هر مبلغ، روش پرداخت، شماره پیگیری و شرح جداگانه وارد کنید.</span></div>
  <div class="actions"><button class="primary" onclick="saveExpense('${edit?invoiceEscape(existing.no):''}')">${edit?'ذخیره اصلاحات':'ثبت هزینه'}</button><button class="secondary" onclick="renderExpenseList()">انصراف</button></div>
- <p class="status">هزینه‌ها جدا از مخارج داخل فاکتور ثبت می‌شوند و در فهرست قابل جستجو، اصلاح، حذف و چاپ هستند.</p></div>`;
- if(edit)document.getElementById('expenseMethod').value=existing.method||'نقدی';
+ <p class="status">می‌توانید هر تعداد ردیف هزینه اضافه کنید. جمع همه ردیف‌ها خودکار محاسبه می‌شود و در گزارش هزینه‌ها و حسابداری منظور خواهد شد.</p></div>`;
+ calcExpenseTotal();
 }
+function addExpenseRow(){const body=document.getElementById('expenseDetailRows');if(!body)return;body.insertAdjacentHTML('beforeend',expenseRowMarkup({},body.querySelectorAll('tr').length));const inputs=body.querySelectorAll('.expense-row-amount');if(inputs.length)inputs[inputs.length-1].focus();}
+function removeExpenseRow(button){const body=document.getElementById('expenseDetailRows');if(!body)return;const rows=body.querySelectorAll('tr');if(rows.length<=1)return alert('حداقل یک ردیف باید باقی بماند.');button.closest('tr').remove();body.querySelectorAll('tr').forEach((tr,i)=>tr.querySelector('.expense-row-index').textContent=i+1);calcExpenseTotal();}
+function calcExpenseTotal(){const body=document.getElementById('expenseDetailRows');if(!body)return 0;let total=0;body.querySelectorAll('.expense-row-amount').forEach(input=>total+=Math.max(0,parseNum(input.value)||0));const out=document.getElementById('expenseTotal');if(out)out.textContent=fmtNum(total);return total;}
 function filterExpensePeople(clearSelection=true){
  const input=document.getElementById('expenseRecipientSearch'),box=document.getElementById('expensePeopleResults'),q=(input.value||'').trim().toLocaleLowerCase();
  if(clearSelection)document.getElementById('expenseRecipient').value='';
@@ -1018,20 +1134,24 @@ function chooseExpensePerson(code){
  document.getElementById('expenseRecipient').value=p.code;
  document.getElementById('expenseRecipientSearch').value=[p.title,p.name,p.family].filter(Boolean).join(' ');
  document.getElementById('expensePeopleResults').style.display='none';
- document.getElementById('expenseAmount').focus();
+ document.querySelector('#expenseDetailRows .expense-row-amount')?.focus();
 }
 function expenseRecipientKey(e){
- if(e.key==='Enter'){e.preventDefault();const first=document.querySelector('#expensePeopleResults .result');if(first){const code=(first.getAttribute('onmousedown')||'').match(/'([^']+)'/)?.[1];if(code)chooseExpensePerson(code);}else document.getElementById('expenseAmount').focus();}
+ if(e.key==='Enter'){e.preventDefault();const first=document.querySelector('#expensePeopleResults .result');if(first){const code=(first.getAttribute('onmousedown')||'').match(/'([^']+)'/)?.[1];if(code)chooseExpensePerson(code);}else document.querySelector('#expenseDetailRows .expense-row-amount')?.focus();}
  if(e.key==='Escape')document.getElementById('expensePeopleResults').style.display='none';
 }
-function expenseFormEnter(event){focusNextField(event,['expenseNo','expenseDate','expenseCategory','expenseRecipientSearch','expenseAmount','expenseMethod','expenseRef','expenseNote']);}
+function expenseFormEnter(event){focusNextField(event,['expenseNo','expenseDate','expenseCategory','expenseRecipientSearch']);}
 function saveExpense(editNo){
- const no=document.getElementById('expenseNo').value.trim(),amount=parseNum(document.getElementById('expenseAmount').value),all=expenseDocs(),category=document.getElementById('expenseCategory').value,recipientCode=document.getElementById('expenseRecipient').value.trim(),recipientPerson=people.find(p=>String(p.code)===String(recipientCode));
+ const no=document.getElementById('expenseNo').value.trim(),all=expenseDocs(),category=document.getElementById('expenseCategory').value,recipientCode=document.getElementById('expenseRecipient').value.trim(),recipientPerson=people.find(p=>String(p.code)===String(recipientCode));
  if(!no)return alert('شماره هزینه را وارد کنید.');
- if(amount<=0)return alert('مبلغ هزینه باید بیشتر از صفر باشد.');
+ const rows=[];let invalid=false;
+ document.querySelectorAll('#expenseDetailRows tr').forEach(tr=>{const amount=parseNum(tr.querySelector('.expense-row-amount').value)||0,method=tr.querySelector('.expense-row-method').value,reference=tr.querySelector('.expense-row-reference').value.trim(),note=tr.querySelector('.expense-row-note').value.trim();if(amount<0)invalid=true;if(amount>0||reference||note)rows.push({amount,method,reference,note});});
+ if(invalid)return alert('مبلغ هر ردیف نمی‌تواند منفی باشد.');
+ if(!rows.length||rows.every(r=>r.amount<=0))return alert('حداقل مبلغ یک ردیف هزینه را وارد کنید.');
  if(category==='حقوق کارمندها'&&!recipientPerson)return alert('برای ثبت حقوق کارمند، ابتدا نام کارمند را از فهرست اشخاص انتخاب کنید.');
  if(all.some(x=>String(x.no)===no&&String(x.no)!==String(editNo||'')))return alert('این شماره هزینه قبلاً ثبت شده است.');
- const doc={no,date:document.getElementById('expenseDate').value.trim(),category,recipient:recipientPerson?[recipientPerson.name,recipientPerson.family].filter(Boolean).join(' '):'',recipientCode:recipientPerson?.code||'',personCode:category==='حقوق کارمندها'?(recipientPerson?.code||''):'',personName:category==='حقوق کارمندها'?(recipientPerson?[recipientPerson.name,recipientPerson.family].filter(Boolean).join(' '):''):'',amount,method:document.getElementById('expenseMethod').value,reference:document.getElementById('expenseRef').value.trim(),note:document.getElementById('expenseNote').value.trim(),createdAt:new Date().toISOString()};
+ const amount=rows.reduce((sum,r)=>sum+r.amount,0),recipient=recipientPerson?[recipientPerson.title,recipientPerson.name,recipientPerson.family].filter(Boolean).join(' '):(document.getElementById('expenseRecipientSearch').value.trim());
+ const doc={no,date:document.getElementById('expenseDate').value.trim(),category,recipient,recipientCode:recipientPerson?.code||'',personCode:category==='حقوق کارمندها'?(recipientPerson?.code||''):'',personName:category==='حقوق کارمندها'?recipient:'',amount,rows,method:rows[0].method,reference:rows[0].reference,note:rows.map(r=>r.note).filter(Boolean).join(' | '),createdAt:new Date().toISOString()};
  if(editNo){const i=all.findIndex(x=>String(x.no)===String(editNo));if(i<0)return alert('هزینه برای اصلاح پیدا نشد.');all[i]=doc;}else all.push(doc);
  localStorage.setItem('momenin_expenses',JSON.stringify(all));localStorage.setItem('momenin_expenses_seq',String(Math.max(Number(localStorage.getItem('momenin_expenses_seq')||2000),Number(no)||2000)));
  alert('هزینه با موفقیت ذخیره شد.');renderExpenseList();
@@ -1045,34 +1165,33 @@ function renderExpenseList(){
 }
 function expenseRows(items){
  if(!items.length)return '<tr><td colspan="7" class="empty">هزینه‌ای ثبت نشده است.</td></tr>';
- return items.map(x=>`<tr onclick="viewExpense('${invoiceEscape(x.no)}')" style="cursor:pointer"><td>${invoiceEscape(x.no)}</td><td>${invoiceEscape(x.date||'')}</td><td>${invoiceEscape(x.category||'')}</td><td>${invoiceEscape(x.recipient||'')}</td><td>${invoiceEscape(x.method||'')}</td><td>${fmtNum(x.amount)}</td><td><button class="secondary" onclick="event.stopPropagation();editExpense('${invoiceEscape(x.no)}')">اصلاح</button> <button class="secondary" onclick="event.stopPropagation();deleteExpense('${invoiceEscape(x.no)}')">حذف</button></td></tr>`).join('');
+ return items.map(x=>`<tr onclick="viewExpense('${invoiceEscape(x.no)}')" style="cursor:pointer"><td>${invoiceEscape(x.no)}</td><td>${invoiceEscape(x.date||'')}</td><td>${invoiceEscape(x.category||'')}</td><td>${invoiceEscape(x.recipient||'')}</td><td>${invoiceEscape(Array.from(new Set(expenseDocRows(x).map(r=>r.method))).join('، '))}</td><td>${fmtNum(x.amount)}</td><td><button class="secondary" onclick="event.stopPropagation();editExpense('${invoiceEscape(x.no)}')">اصلاح</button> <button class="secondary" onclick="event.stopPropagation();deleteExpense('${invoiceEscape(x.no)}')">حذف</button></td></tr>`).join('');
 }
 function filterExpenseList(){
  const q=document.getElementById('expenseSearch').value.trim().toLowerCase();
- const all=expenseDocs().slice().reverse().filter(x=>[x.no,x.category,x.recipient,x.reference,x.note].some(v=>String(v||'').toLowerCase().includes(q)));
+ const all=expenseDocs().slice().reverse().filter(x=>[x.no,x.category,x.recipient,x.reference,x.note,...expenseDocRows(x).flatMap(r=>[r.method,r.reference,r.note])].some(v=>String(v||'').toLowerCase().includes(q)));
  document.getElementById('expenseRows').innerHTML=expenseRows(all);
 }
 function editExpense(no){const x=expenseDocs().find(v=>String(v.no)===String(no));if(!x)return alert('هزینه پیدا نشد.');renderExpenseForm(x);}
 function deleteExpense(no){if(!confirm('هزینه شماره '+no+' حذف شود؟'))return;localStorage.setItem('momenin_expenses',JSON.stringify(expenseDocs().filter(x=>String(x.no)!==String(no))));renderExpenseList();}
 function viewExpense(no){
  const x=expenseDocs().find(v=>String(v.no)===String(no));if(!x)return alert('هزینه پیدا نشد.');
- const html=`<div class="print-invoice" id="printExpense"><div class="print-head"><h1>مومنین</h1><div>تأمین و پخش ادویه‌جات</div><h2>رسید ثبت هزینه</h2></div><div class="print-meta"><div>شماره: <b>${invoiceEscape(x.no)}</b></div><div>تاریخ: <b>${invoiceEscape(x.date||'')}</b></div><div>دسته‌بندی: <b>${invoiceEscape(x.category||'')}</b></div><div>دریافت‌کننده: <b>${invoiceEscape(x.recipient||'')}</b></div><div>روش پرداخت: <b>${invoiceEscape(x.method||'')}</b></div><div>شماره پیگیری: <b>${invoiceEscape(x.reference||'')}</b></div></div><div class="totalbar"><b>مبلغ هزینه: ${fmtNum(x.amount)} ریال</b></div><div class="print-extra">شرح: ${invoiceEscape(x.note||'')}</div><div class="signatures"><span>امضای پرداخت‌کننده</span><span>امضای دریافت‌کننده</span></div></div>`;
- document.getElementById('workspace').innerHTML=`<div class="page"><div class="page-head"><h2>هزینه شماره ${invoiceEscape(x.no)}</h2><div><button class="primary" onclick="printExpenseDoc()">چاپ</button> <button class="secondary" onclick="editExpense('${invoiceEscape(x.no)}')">اصلاح</button> <button class="secondary" onclick="renderExpenseList()">بازگشت</button></div></div>${html}</div>`;
+ const details=expenseDocRows(x),rows=details.map((r,i)=>`<tr><td>${i+1}</td><td>${fmtNum(r.amount)}</td><td>${invoiceEscape(r.method)}</td><td>${invoiceEscape(r.reference||'')}</td><td>${invoiceEscape(r.note||'')}</td></tr>`).join('');
+ const html=`<div class="print-invoice" id="printExpense">${invoiceBrandHeader('رسید ثبت هزینه',{...x,personName:x.personName||x.recipient||''},'دریافت‌کننده','شماره هزینه')}<div class="print-meta"><div>دسته‌بندی: <b>${invoiceEscape(x.category||'')}</b></div><div>دریافت‌کننده: <b>${invoiceEscape(x.recipient||'')}</b></div></div><table class="print-table"><thead><tr><th>ردیف</th><th>مبلغ (ریال)</th><th>روش پرداخت</th><th>شماره پیگیری / چک</th><th>شرح هزینه</th></tr></thead><tbody>${rows}</tbody></table><div class="print-totals"><div class="grand">جمع کل هزینه: <b>${fmtNum(x.amount)} ریال</b></div></div><div class="signatures"><span>امضای پرداخت‌کننده</span><span>امضای دریافت‌کننده</span></div></div>`;
+ document.getElementById('workspace').innerHTML=`<div class="page"><div class="page-head"><h2>هزینه شماره ${invoiceEscape(x.no)}</h2><div><button class="primary" onclick="openInvoicePrint('printExpense','A4','رسید ثبت هزینه')">چاپ</button> <button class="secondary" onclick="openInvoicePrint('printExpense','A5','رسید ثبت هزینه')">چاپ A5</button> <button class="secondary" onclick="openInvoicePrint('printExpense','ROLL','رسید ثبت هزینه')">چاپ رول</button> <button class="secondary" onclick="editExpense('${invoiceEscape(x.no)}')">اصلاح</button> <button class="secondary" onclick="renderExpenseList()">بازگشت</button></div></div>${html}</div>`;
 }
-function printExpenseDoc(){
- const area=document.getElementById('printExpense');if(!area)return;const w=window.open('','_blank','width=900,height=700');if(!w)return alert('لطفاً اجازه بازشدن پنجره چاپ را بدهید.');
- w.document.write(`<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>چاپ هزینه</title><style>body{font-family:Tahoma;padding:24px}.print-head{text-align:center;border-bottom:2px solid #54258b;padding-bottom:12px}.print-head h1{color:#54258b}.print-meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}.totalbar{background:#f1ebfa;padding:14px;margin-top:18px}.print-extra{margin-top:18px}.signatures{display:flex;justify-content:space-between;margin-top:65px}.signatures span{width:35%;border-top:1px solid #777;text-align:center;padding-top:8px}</style></head><body>${area.outerHTML}<script>window.onload=()=>window.print()<\/script></body></html>`);w.document.close();
-}
-
+function printExpenseDoc(){openInvoicePrint('printExpense','A4','رسید ثبت هزینه');}
 
 // ابزارهای عمومی چاپ، PDF، خروجی و ورود اطلاعات
 function printCurrentSection(){
  const source=document.getElementById('workspace');if(!source)return;
  const clone=source.cloneNode(true);
- clone.querySelectorAll('button,.actions,.status,.lookup-active').forEach(el=>{if(el.closest('#globalDataTools'))el.remove();});
+ clone.querySelectorAll('button,.actions,.lookup-active').forEach(el=>el.remove());
  clone.querySelectorAll('input,textarea,select').forEach(el=>{const span=document.createElement('span');span.textContent=el.tagName==='SELECT'?(el.selectedOptions[0]?.textContent||''):el.value;span.style.cssText='display:inline-block;min-width:40px;padding:3px 5px;border-bottom:1px dotted #999';el.replaceWith(span);});
+ const sectionTitle=clone.querySelector('.page-head h2,.page-head h3,h2,h3')?.textContent?.trim()||'گزارش و اطلاعات';
+ clone.querySelectorAll('.page-head').forEach(el=>el.remove());
  const w=window.open('','_blank','width=1100,height=850');if(!w)return alert('لطفاً اجازه بازشدن پنجره چاپ را بدهید.');
- w.document.write(`<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>چاپ - حسابداری مومنین</title><style>body{font-family:Tahoma,Arial,sans-serif;padding:18px;color:#222}h1,h2,h3{color:#54258b}table{width:100%;border-collapse:collapse;margin:12px 0}th{background:#54258b!important;color:white!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}th,td{border:1px solid #aaa;padding:6px;text-align:center;font-size:11px}.page-head{border-bottom:2px solid #54258b;padding-bottom:10px;margin-bottom:12px}.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.field{margin:5px}.totalbar{padding:10px;background:#eee8ff;margin:10px 0}.print-invoice{border:0}.actions,button{display:none!important}@page{size:auto;margin:12mm}</style></head><body><h2>حسابداری مومنین</h2>${clone.innerHTML}<script>window.onload=()=>window.print()<\/script></body></html>`);w.document.close();
+ w.document.write(`<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>چاپ - ${invoiceEscape(sectionTitle)}</title>${unifiedPrintStyles()}</head><body>${brandedPrintHeader(sectionTitle)}<main>${clone.innerHTML}</main><script>window.onload=()=>window.print()<\/script></body></html>`);w.document.close();
 }
 // ورود و خروج اکسل مستقل برای هر بخش؛ اسناد فروش/خرید و دریافت/پرداخت عمداً پشتیبانی نمی‌شوند.
 window.sectionExcelTarget='';
@@ -1288,7 +1407,7 @@ function importDataFile(input){
  };if(/\.json$/i.test(file.name))reader.readAsText(file,'utf-8');else reader.readAsArrayBuffer(file);
 }
 
-const dataToolsObserver=new MutationObserver(()=>{const tools=document.getElementById('globalDataTools');const ws=document.getElementById('workspace');if(tools&&ws)tools.style.display=ws.querySelector('.page')?'flex':'none';});
+const dataToolsObserver=new MutationObserver(()=>{const tools=document.getElementById('globalDataTools');const ws=document.getElementById('workspace');if(tools&&ws){const pageTitle=ws.querySelector('.page-head h2')?.textContent||'';const isPreInvoice=pageTitle.includes('پیش‌فاکتور');const isSalesOrPurchaseInvoice=!!ws.querySelector('#invoiceRows,#printPurchase,#printInvoice')&&!isPreInvoice;tools.style.display=ws.querySelector('.page')&&!isSalesOrPurchaseInvoice?'flex':'none';}});
 dataToolsObserver.observe(document.getElementById('workspace'),{childList:true,subtree:true});
 
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLookup()});
@@ -1373,7 +1492,17 @@ function renderPersonLedgerDetails(){
 }
 function applyPersonLedger(code,clear=false){renderPersonLedger(code,clear?'':document.getElementById('ledgerFrom').value.trim(),clear?'':document.getElementById('ledgerTo').value.trim())}
 function renderLedgerSearch(){renderPersonLedgerPicker()}
-function printPersonLedger(){const c=window.currentLedger;if(!c)return;const p=people.find(x=>String(x.code)===String(c.code));const rows=ledgerRowsFor(c.code,c.from,c.to);const body=rows.map((x,i)=>`<tr><td>${i+1}</td><td>${invoiceEscape(x.date)}</td><td>${x.label}</td><td>${invoiceEscape(x.no)}</td><td>${invoiceEscape(x.note)}</td><td>${ledgerMoney(x.debit)}</td><td>${ledgerMoney(x.credit)}</td><td>${ledgerMoney(Math.abs(x.balance))} ${x.balance>0?'بدهکار':x.balance<0?'بستانکار':'-'}</td></tr>`).join('');const w=window.open('','_blank','width=1100,height=800');if(!w)return alert('لطفاً اجازه بازشدن پنجره چاپ را بدهید.');w.document.write(`<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><title>دفتر حساب</title><style>body{font-family:Tahoma;padding:20px}h2{color:#54258b}table{width:100%;border-collapse:collapse}th{background:#54258b;color:white}td,th{border:1px solid #bbb;padding:8px;text-align:center}.summary{margin:18px 0;background:#eee8ff;padding:12px}</style><h2>حسابداری مومنین - دفتر حساب اشخاص</h2><b>شخص: ${invoiceEscape([p?.name,p?.family].filter(Boolean).join(' '))} | کد: ${invoiceEscape(c.code)}</b><div class="summary">جمع بدهکار: ${ledgerMoney(rows.reduce((s,x)=>s+x.debit,0))} | جمع بستانکار: ${ledgerMoney(rows.reduce((s,x)=>s+x.credit,0))} | مانده: ${ledgerMoney(Math.abs(rows.reduce((s,x)=>s+x.debit-x.credit,0)))}</div><table><thead><tr><th>ردیف</th><th>تاریخ</th><th>نوع</th><th>شماره</th><th>شرح</th><th>بدهکار</th><th>بستانکار</th><th>مانده</th></tr></thead><tbody>${body}</tbody></table><script>window.onload=()=>window.print()<\/script></html>`);w.document.close()}
+function printPersonLedger(){
+ const c=window.currentLedger;if(!c)return;
+ const p=people.find(x=>String(x.code)===String(c.code));
+ const rows=ledgerRowsFor(c.code,c.from,c.to);
+ const body=rows.map((x,i)=>`<tr><td>${i+1}</td><td>${invoiceEscape(x.date)}</td><td>${invoiceEscape(x.label)}</td><td>${invoiceEscape(x.no)}</td><td>${invoiceEscape(x.note)}</td><td>${ledgerMoney(x.debit)}</td><td>${ledgerMoney(x.credit)}</td><td>${ledgerMoney(Math.abs(x.balance))} ${x.balance>0?'بدهکار':x.balance<0?'بستانکار':'-'}</td></tr>`).join('');
+ const personName=[p?.title,p?.name,p?.family].filter(Boolean).join(' ');
+ const meta=`<div>شخص: <b>${invoiceEscape(personName)}</b></div><div>کد شخص: <b>${invoiceEscape(c.code)}</b></div><div>از تاریخ: ${invoiceEscape(c.from||'—')} تا ${invoiceEscape(c.to||'—')}</div>`;
+ const summary=`<div class="summary"><b>جمع بدهکار: ${ledgerMoney(rows.reduce((s,x)=>s+x.debit,0))}</b><b>جمع بستانکار: ${ledgerMoney(rows.reduce((s,x)=>s+x.credit,0))}</b><b>مانده: ${ledgerMoney(Math.abs(rows.reduce((s,x)=>s+x.debit-x.credit,0)))}</b></div>`;
+ const w=window.open('','_blank','width=1100,height=800');if(!w)return alert('لطفاً اجازه بازشدن پنجره چاپ را بدهید.');
+ w.document.write(`<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>دفتر حساب اشخاص</title>${unifiedPrintStyles()}</head><body>${brandedPrintHeader('دفتر حساب اشخاص',meta)}${summary}<table><thead><tr><th>ردیف</th><th>تاریخ</th><th>نوع</th><th>شماره</th><th>شرح</th><th>بدهکار</th><th>بستانکار</th><th>مانده</th></tr></thead><tbody>${body||'<tr><td colspan="8">تراکنشی ثبت نشده است.</td></tr>'}</tbody></table><script>window.onload=()=>window.print()<\/script></body></html>`);w.document.close();
+}
 
 
 // همگام‌سازی کنترل‌شده بین دستگاه‌ها؛ از بازنویسی خاموش اطلاعات جلوگیری می‌کند.
@@ -1659,4 +1788,84 @@ function showFiscalMonthDetail(year,month){
  document.getElementById('fiscalPLDetail').innerHTML=detail;
 }
 
-</script></body></html>
+
+function toggleLoginPassword(){const p=document.getElementById('loginPassword');if(p)p.type=p.type==='password'?'text':'password';}
+
+/* قفل ورود محلی؛ پاسخ هر سه پرسش بازیابی به‌صورت اثر رمزنگاری‌شده نگهداری می‌شود. */
+async function momeninDigest(pw,salt){
+ if(!crypto?.subtle)throw new Error('مرورگر از رمزنگاری امن پشتیبانی نمی‌کند؛ برنامه را از HTTPS باز کنید.');
+ const enc=new TextEncoder(),material=await crypto.subtle.importKey('raw',enc.encode(pw),'PBKDF2',false,['deriveBits']);
+ const bits=await crypto.subtle.deriveBits({name:'PBKDF2',salt:enc.encode(salt),iterations:210000,hash:'SHA-256'},material,256);
+ return Array.from(new Uint8Array(bits),b=>b.toString(16).padStart(2,'0')).join('');
+}
+(()=>{
+ const KEY='momenin_login_verifier_v1',SALT='momenin_login_salt_v1',gate=document.getElementById('loginGate'),form=document.getElementById('loginForm');
+ const pass=document.getElementById('loginPassword'),confirmInput=document.getElementById('loginPasswordConfirm'),hint=document.getElementById('loginHint'),submit=document.getElementById('loginSubmit'),err=document.getElementById('loginError');
+ let setup=!(localStorage.getItem(KEY)&&localStorage.getItem(SALT));
+ if(!setup){confirmInput.required=false;confirmInput.style.display='none';}
+ if(setup){confirmInput.style.display='block';confirmInput.required=true;hint.textContent='برای نخستین ورود، یک رمز حداقل ۸ نویسه‌ای تعیین کنید. پس از ورود، سه پاسخ بازیابی را در تنظیمات ثبت کنید.';confirmInput.style.display='block';confirmInput.required=true;submit.textContent='ثبت رمز و ورود';pass.autocomplete='new-password';}
+ const recoveryBtn=document.createElement('button');recoveryBtn.type='button';recoveryBtn.textContent='فراموشی رمز عبور / بازیابی';recoveryBtn.style.cssText='background:#eee8ff;color:#54258b;margin-top:8px';form.appendChild(recoveryBtn);
+ const resetBtn=document.createElement('button');resetBtn.type='button';resetBtn.textContent='رمز را ندارم؛ تنظیم دوباره قفل همین نسخه آزمایشی';resetBtn.style.cssText='background:#fff;color:#8a3b16;border:1px solid #d8b49b;margin-top:8px';form.appendChild(resetBtn);
+ resetBtn.addEventListener('click',()=>{
+  if(!window.confirm('رمز ورود و پاسخ‌های بازیابی این نسخه بازنشانی می‌شوند تا بتوانید رمز و سه پاسخ جدید تعریف کنید. اطلاعات حسابداری، اشخاص، کالاها، فاکتورها و اسناد پاک نمی‌شوند. پس از ورود، حتماً از تنظیمات سه پاسخ بازیابی را دوباره ثبت کنید. ادامه می‌دهید؟'))return;
+  // Reset only the local login/recovery credentials. Accounting records remain untouched.
+  [KEY,SALT,'momenin_recovery_questions_v1','momenin_recovery_failures_v1','momenin_recovery_lock_until_v1'].forEach(k=>localStorage.removeItem(k));
+  setup=true;pass.value='';confirmInput.value='';confirmInput.style.display='block';confirmInput.required=true;pass.autocomplete='new-password';
+  hint.textContent='قفل ورود و بازیابی بازنشانی شد. رمز جدید حداقل ۸ نویسه‌ای تعیین کنید و آن را تکرار کنید؛ سپس در تنظیمات سه پاسخ بازیابی تازه ثبت کنید.';
+  submit.textContent='ثبت رمز جدید و ورود';err.textContent='';pass.focus();
+ });
+ recoveryBtn.addEventListener('click',async()=>{
+  try{
+   const raw=localStorage.getItem('momenin_recovery_questions_v1');if(!raw)throw new Error('پرسش‌های بازیابی هنوز در تنظیمات ثبت نشده‌اند. اگر رمز را فراموش کرده‌اید، در این نسخه امکان بازیابی وجود ندارد.');
+   const lockUntil=Number(localStorage.getItem('momenin_recovery_lock_until_v1')||0);if(Date.now()<lockUntil)throw new Error('به‌دلیل چند پاسخ نادرست، بازیابی موقتاً قفل شده است. چند دقیقه دیگر دوباره تلاش کنید.');
+   const saved=JSON.parse(raw),prompts=['نام دبیرستان را وارد کنید:','شماره تلفن شخص معرفی‌شده را وارد کنید:','نام پدر و مادر را وارد کنید:'];let valid=true;
+   for(let i=0;i<3;i++){const a=prompt('پرسش '+(i+1)+' از ۳: '+prompts[i]);if(a===null)return;let matched=false;for(const candidate of recoveryAnswerCandidates(a,i!==1)){const hash=await momeninDigest(candidate,saved.answers[i].salt);if(hash===saved.answers[i].verifier){matched=true;break;}}if(!matched)valid=false;}
+   if(!valid){const failures=Number(localStorage.getItem('momenin_recovery_failures_v1')||0)+1;localStorage.setItem('momenin_recovery_failures_v1',String(failures));if(failures>=5){localStorage.setItem('momenin_recovery_lock_until_v1',String(Date.now()+5*60*1000));localStorage.setItem('momenin_recovery_failures_v1','0');}throw new Error('یک یا چند پاسخ نادرست است. نام‌ها با یک تفاوت کوچک نوشتاری پذیرفته می‌شوند؛ شماره تلفن باید از نظر رقم‌ها درست باشد.');}
+   localStorage.removeItem('momenin_recovery_failures_v1');localStorage.removeItem('momenin_recovery_lock_until_v1');
+   const a=prompt('پاسخ‌ها صحیح است. رمز جدید را وارد کنید (حداقل ۸ نویسه):');if(a===null)return;if(a.length<8)throw new Error('رمز جدید باید حداقل ۸ نویسه داشته باشد.');const b=prompt('رمز جدید را دوباره وارد کنید:');if(a!==b)throw new Error('تکرار رمز یکسان نیست.');
+   const salt=Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('');localStorage.setItem(SALT,salt);localStorage.setItem(KEY,await momeninDigest(a,salt));alert('رمز ورود با موفقیت بازیابی و تغییر کرد. پاسخ‌های بازیابی بدون تغییر باقی ماندند.');
+  }catch(e){alert(e.message||'بازیابی رمز انجام نشد.');}
+ });
+ form.addEventListener('submit',async e=>{e.preventDefault();err.textContent='';submit.disabled=true;submit.textContent='لطفاً صبر کنید…';
+  try{const pw=pass.value;if(pw.length<8)throw new Error('رمز باید حداقل ۸ نویسه داشته باشد.');
+   if(setup){if(pw!==confirmInput.value)throw new Error('تکرار رمز با رمز اول یکسان نیست.');const salt=Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('');localStorage.setItem(SALT,salt);localStorage.setItem(KEY,await momeninDigest(pw,salt));setup=false;}
+   else{confirmInput.required=false;confirmInput.style.display='none';const salt=localStorage.getItem(SALT);if(await momeninDigest(pw,salt)!==localStorage.getItem(KEY))throw new Error('رمز عبور نادرست است.');}
+   gate.remove();
+  }catch(ex){err.textContent=ex.message||'خطا در بررسی رمز.';pass.value='';pass.focus();}
+  finally{submit.disabled=false;submit.textContent=setup?'ثبت رمز و ورود':'ورود به برنامه';if(!setup){confirmInput.required=false;confirmInput.style.display='none';}}
+ });
+ pass.focus();
+})();
+</script>
+<script>
+(function(){
+  let installPromptEvent = null;
+  const installButton = document.getElementById('pwaInstallButton');
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    window.addEventListener('load', function(){
+      navigator.serviceWorker.register('./service-worker.js').catch(function(err){
+        console.warn('ثبت نسخه آفلاین انجام نشد:', err);
+      });
+    });
+  }
+  window.addEventListener('beforeinstallprompt', function(event){
+    event.preventDefault();
+    installPromptEvent = event;
+    if (installButton) installButton.hidden = false;
+  });
+  if (installButton) installButton.addEventListener('click', async function(){
+    if (!installPromptEvent) {
+      alert('اگر گزینه نصب نمایش داده نمی‌شود، از منوی مرورگر گزینه Install app یا Add to Home screen را بررسی کنید.');
+      return;
+    }
+    installPromptEvent.prompt();
+    await installPromptEvent.userChoice;
+    installPromptEvent = null;
+    installButton.hidden = true;
+  });
+  window.addEventListener('appinstalled', function(){
+    if (installButton) installButton.hidden = true;
+  });
+})();
+</script>
+</body></html>
